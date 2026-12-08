@@ -39,3 +39,12 @@ export function generateGreenhouseQuoteUrl(params: GreenhouseQuoteParams): strin
     `Mohon info rincian perkiraan biaya dan tahapan survei selanjutnya. Terima kasih.`;
   return `${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`;
 }
+
+export function generateTunnelGaramInquiryUrl(sizeLabel: string = '4x12 m / 4x24 m (Konsultasi)'): string {
+  const text = `Halo Agrokomplek Cemerlang, saya ingin konsultasi & minta rincian biaya paket Tunnel Garam (Rumah Prisma Garam):\n` +
+    `• Pilihan Ukuran: ${sizeLabel}\n` +
+    `• Lokasi Lahan / Tambak: ...\n` +
+    `• Kebutuhan Unit: ...\n\n` +
+    `Mohon info spesifikasi rangka anti-korosi, plastik UV, geomembrane, serta pengiriman/pemasangannya. Terima kasih.`;
+  return `${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`;
+}

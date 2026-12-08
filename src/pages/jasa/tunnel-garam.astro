@@ -1,0 +1,580 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/common/Breadcrumb.astro';
+import { getTunnelGaramServiceSchema, getBreadcrumbSchema, getFaqSchema } from '../../utils/seo';
+import { generateTunnelGaramInquiryUrl } from '../../utils/whatsapp';
+
+const waPrimaryUrl = generateTunnelGaramInquiryUrl('Konsultasi Paket Tunnel Garam (4x12 m / 4x24 m)');
+const wa4x12Url = generateTunnelGaramInquiryUrl('Paket Standar 4 x 12 Meter (48 m²)');
+const wa4x24Url = generateTunnelGaramInquiryUrl('Paket Komersial 4 x 24 Meter (96 m²)');
+const waCustomUrl = generateTunnelGaramInquiryUrl('Pengadaan Koperasi / Multi-Unit Custom');
+
+const tunnelFaqs = [
+  {
+    question: 'Apa fungsi utama tunnel garam (rumah prisma garam) di lahan tambak?',
+    answer:
+      'Tunnel garam berfungsi sebagai pelindung meja kristalisasi air tua (brine) berbentuk lengkung dengan atap plastik UV 200 mikron dan alas geomembrane HDPE. Ruang tertutup ini menahan air hujan sekaligus menaikkan suhu penguapan hingga 45°C–55°C agar garam cepat mengkristal, putih bersih, dan siap panen sepanjang tahun.',
+  },
+  {
+    question: 'Mana yang sebaiknya dipilih antara tunnel garam ukuran 4x12 m atau 4x24 m?',
+    answer:
+      'Ukuran 4 × 12 meter (48 m²) cocok untuk petambak mandiri, uji coba klaster awal, atau petak lahan terbatas. Sementara ukuran 4 × 24 meter (96 m²) lebih disarankan untuk koperasi garam, program kelompok tani, dan produksi rutin skala komersial karena kapasitas panen dua kali lipat dengan biaya per meter persegi yang lebih ekonomis.',
+  },
+  {
+    question: 'Apakah Agrokomplek Cemerlang menyediakan pembelian material saja atau terima beres terpasang?',
+    answer:
+      'Keduanya tersedia. Anda dapat memesan paket material lengkap siap rakit (rangka anti-korosi, plastik UV 200 mikron, geomembrane HDPE, spring clip profil lock) untuk dipasang mandiri, atau memilih layanan terima beres lengkap dengan tim aplikator kami langsung ke lokasi tambak.',
+  },
+  {
+    question: 'Berapa kadar NaCl dan mutu garam yang dihasilkan dari sistem tunnel garam?',
+    answer:
+      'Karena air garam terlindung dari kontaminasi lumpur tanah, debu angin, dan air hujan, garam yang dihasilkan umumnya masuk kategori kualitas 1 (K1) berwarna putih kristal bersih dengan kadar NaCl berkisar 95%–98%, sesuai untuk kebutuhan garam konsumsi maupun industri pengolahan.',
+  },
+  {
+    question: 'Bagaimana daya tahan rangka tunnel garam terhadap udara asin di pesisir?',
+    answer:
+      'Kami tidak menggunakan besi tipis biasa yang cepat keropos di lingkungan pesisir. Struktur tunnel garam menggunakan pipa PVC heavy-duty atau pipa galvanis berlapis pelindung anti-korosi dengan geometri lengkung aerodinamis sehingga mampu bertahan 5–10 tahun di kawasan pantai.',
+  },
+  {
+    question: 'Wilayah mana saja yang dilayani untuk pengiriman dan pembangunan tunnel garam?',
+    answer:
+      'Dari gudang dan workshop kami di Malang, Jawa Timur, kami melayani pengiriman dan pemasangan ke sentra garam Madura (Sumenep, Pamekasan, Sampang), Pantura Jawa (Pati, Rembang, Cirebon, Indramayu), Bali, NTB/NTT, Sulawesi Selatan, hingga wilayah pesisir lainnya di seluruh Indonesia.',
+  },
+];
+
+const serviceSchema = getTunnelGaramServiceSchema();
+const faqSchema = getFaqSchema(tunnelFaqs);
+const breadcrumbSchema = getBreadcrumbSchema([
+  { name: 'Beranda', url: 'https://agrokomplekcemerlang.com/' },
+  { name: 'Jasa Pembuatan Greenhouse', url: 'https://agrokomplekcemerlang.com/jasa/pembuatan-greenhouse/' },
+  { name: 'Jasa Pembuatan Tunnel Garam', url: 'https://agrokomplekcemerlang.com/jasa/tunnel-garam/' },
+]);
+
+const tunnelKeywords = [
+  'jasa pembuatan tunnel garam',
+  'tunnel garam 4x12',
+  'tunnel garam 4x24',
+  'rumah prisma garam',
+  'paket tunnel garam lengkap',
+  'greenhouse garam',
+  'biaya pembuatan tunnel garam',
+  'supplier material tunnel garam',
+  'plastik uv 200 mikron tunnel garam',
+  'geomembrane hdpe tambak garam',
+  'tunnel garam koperasi',
+  'tunnel garam indonesia',
+];
+---
+
+<BaseLayout
+  title="Jasa Pembuatan Tunnel Garam 4x12 & 4x24 - Agrokomplek Cemerlang"
+  description="Paket jasa pembuatan tunnel garam ukuran standar 4x12 m dan 4x24 m lengkap plastik UV 200 mikron & geomembrane HDPE. Kirim dan pasang se-Indonesia."
+  image="/images/greenhouse/tunnel-garam-greenhouse.webp"
+  keywords={tunnelKeywords}
+  jsonLd={[serviceSchema, breadcrumbSchema, faqSchema]}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-20 space-y-14">
+
+    <!-- Breadcrumb -->
+    <Breadcrumb
+      items={[
+        { label: 'Jasa Pembuatan Greenhouse', href: '/jasa/pembuatan-greenhouse/' },
+        { label: 'Tunnel Garam (Rumah Prisma Garam)' },
+      ]}
+    />
+
+    <!-- Hero Section -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center border-b border-[#dedad0] pb-12 pt-2">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-sm text-xs font-bold uppercase tracking-wider bg-[#e4e5da] text-[#064e3b] border border-[#dedad0]">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#064e3b]"></span>
+          Paket Material &amp; Jasa Pasang • Ukuran Standar 4×12 m &amp; 4×24 m
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#1b2819] leading-[1.15]">
+          Jasa Pembuatan Tunnel Garam (Rumah Prisma Garam) Ukuran 4×12 &amp; 4×24
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#485245] leading-relaxed max-w-2xl">
+          <strong>Agrokomplek Cemerlang</strong> menyediakan paket lengkap material dan jasa konstruksi <strong>tunnel garam</strong> untuk petambak mandiri, kelompok tani, dan koperasi pesisir. Lindungi meja kristalisasi dari hujan, tingkatkan suhu penguapan, dan hasilkan garam putih K1 (NaCl 95%–98%) sepanjang tahun.
+        </p>
+
+        <!-- Key Spec Strip -->
+        <div class="grid grid-cols-3 gap-3 pt-1 max-w-xl">
+          <div class="bg-[#f4f1ea] border border-[#dedad0] rounded-md p-3">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-[#637066]">Ukuran Standar</div>
+            <div class="font-mono font-bold text-sm sm:text-base text-[#1b2819] mt-0.5">4×12m &amp; 4×24m</div>
+          </div>
+          <div class="bg-[#f4f1ea] border border-[#dedad0] rounded-md p-3">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-[#637066]">Suhu Evaporasi</div>
+            <div class="font-mono font-bold text-sm sm:text-base text-[#1b2819] mt-0.5">45°C – 55°C</div>
+          </div>
+          <div class="bg-[#f4f1ea] border border-[#dedad0] rounded-md p-3">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-[#637066]">Mutu Kristal</div>
+            <div class="font-mono font-bold text-sm sm:text-base text-[#1b2819] mt-0.5">K1 • NaCl 95%+</div>
+          </div>
+        </div>
+
+        <!-- Direct WA CTAs -->
+        <div class="flex flex-wrap items-center gap-3 pt-3">
+          <a
+            href="#ukuran-standar"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#064e3b] hover:bg-[#047857] text-[#edeae1] font-semibold text-sm transition-all shadow-xs select-none"
+          >
+            <span>Bandingkan Paket 4×12 &amp; 4×24</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
+
+          <a
+            href={waPrimaryUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#a34e0f] hover:bg-[#873d08] text-white font-bold text-sm transition-all shadow-xs select-none"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/>
+            </svg>
+            <span>Tanya Harga &amp; RAB via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="lg:col-span-5">
+        <div class="rounded-lg overflow-hidden border border-[#dedad0] bg-[#f4f1ea]">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img
+              src="/images/greenhouse/tunnel-garam-greenhouse.webp"
+              alt="Paket Konstruksi Tunnel Garam Rumah Prisma Garam 4x12 dan 4x24 Meter Agrokomplek Cemerlang"
+              class="w-full h-full object-cover object-[center_35%]"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+          <div class="bg-[#064e3b] text-[#edeae1] px-4 py-3 flex items-center justify-between text-xs">
+            <span class="font-semibold">Siap Kirim Material &amp; Pasang Nasional</span>
+            <span class="font-mono text-[#a9bfa4]">48 m² / 96 m²</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AEO Direct-Answer Summary Box -->
+    <section aria-labelledby="definisi-tunnel-garam" class="bg-[#f4f1ea] border border-[#dedad0] rounded-lg p-6 sm:p-8 space-y-3">
+      <div class="text-xs font-bold uppercase tracking-wider text-[#064e3b]">
+        Jawaban Cepat • Konsep &amp; Dimensi Standar
+      </div>
+      <h2 id="definisi-tunnel-garam" class="text-xl sm:text-2xl font-extrabold text-[#1b2819] tracking-tight">
+        Mengenal Tunnel Garam (Prisma Garam) &amp; Alasan Memakai Ukuran 4×12 m atau 4×24 m
+      </h2>
+      <p class="text-sm sm:text-base text-[#364239] leading-relaxed max-w-4xl">
+        <strong>Tunnel garam</strong> adalah teknologi rumah pelindung tambak (<em>salt greenhouse</em>) beratap plastik UV 200 mikron dan beralas geomembrane HDPE hitam untuk mempercepat kristalisasi air tua menjadi garam higienis. Ukuran <strong>4 × 12 meter (48 m²)</strong> dan <strong>4 × 24 meter (96 m²)</strong> dipakai sebagai standar nasional di berbagai sentra garam karena bentang lebar 4 meter stabil menghadapi angin pesisir, minim sambungan plastik UV, serta praktis saat pengerukan panen dan penataan baris klaster tambak.
+      </p>
+    </section>
+
+    <!-- 6 Keunggulan Tunnel Garam -->
+    <section class="space-y-6">
+      <div>
+        <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">Nilai Tambah bagi Petambak &amp; Koperasi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight mt-1">
+          Keunggulan Sistem Tunnel Garam Dibanding Tambak Konvensional
+        </h2>
+        <p class="text-sm sm:text-base text-[#485245] mt-2 max-w-3xl">
+          Dirancang agar petani garam tidak lagi bergantung pada cuaca kemarau panjang dan mampu menghasilkan garam konsumsi maupun industri bernilai jual tinggi.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">01</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Bebas Gangguan Hujan (365 Hari)</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Atap plastik UV menutup penuh meja kristalisasi sehingga air tua tidak tercampur air hujan dan proses panen tetap berlangsung meski musim hujan.
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">02</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Penguapan 2–3× Lebih Cepat</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Panas matahari terperangkap efektif di dalam ruang prisma (<strong>45°C–55°C</strong>), mempercepat pembentukan kristal garam dan meningkatkan frekuensi panen per bulan.
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">03</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Garam Putih Bersih (NaCl 95%–98%)</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Alas <strong>geomembrane HDPE</strong> mencegah garam bercampur lumpur dasar tanah dan terhindar dari debu luar, menghasilkan garam K1 bersih tanpa perlu pencucian ulang berlebih.
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">04</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Rangka Tahan Korosi Udara Pantai</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Menggunakan pipa lengkung PVC heavy-duty atau pipa galvanis coated tahan uap garam agar konstruksi tidak mudah berkarat dan awet 5–10 tahun.
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">05</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Kokoh Menghadapi Angin Pesisir</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Struktur busur lengkung aerodinamis dilengkapi pengunci plastik UV profil lock / spring clip agar lembaran atap tetap tegang dan tidak mudah robek.
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <div class="w-8 h-8 rounded-sm bg-[#e4e5da] border border-[#dedad0] flex items-center justify-center font-mono text-xs font-bold text-[#064e3b]">06</div>
+          <h3 class="font-bold text-[#1b2819] text-base">Bisa Beli Material atau Terima Beres</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Fleksibel sesuai kebutuhan anggaran: tersedia paket kirim material lengkap siap pasang maupun layanan instalasi tuntas oleh tim teknisi Agrokomplek Cemerlang.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paket Ukuran Standar 4x12 m & 4x24 m -->
+    <section id="ukuran-standar" class="border-t border-[#dedad0] pt-12 space-y-6 scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">Pilihan Paket Ukuran</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight mt-1">
+            Paket Tunnel Garam Standar 4×12 Meter &amp; 4×24 Meter
+          </h2>
+        </div>
+        <a
+          href={waCustomUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-xs font-bold text-[#064e3b] hover:text-[#047857] inline-flex items-center gap-1"
+        >
+          <span>Pengadaan koperasi / proyek multi-unit? Konsultasi &rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Paket 4x12 -->
+        <div class="bg-white border border-[#dedad0] rounded-lg overflow-hidden flex flex-col justify-between">
+          <div class="p-6 sm:p-8 space-y-5">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 rounded-sm text-[11px] font-bold uppercase tracking-wider bg-[#f4f1ea] text-[#1b2819] border border-[#dedad0]">
+                  Paket Petambak Mandiri &amp; Pilot
+                </span>
+                <h3 class="text-2xl font-extrabold text-[#1b2819] mt-2">
+                  Tunnel Garam 4 × 12 Meter
+                </h3>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-[11px] uppercase font-semibold text-[#637066]">Luas Meja</div>
+                <div class="font-mono text-2xl font-extrabold text-[#064e3b]">48 m²</div>
+              </div>
+            </div>
+
+            <p class="text-sm text-[#485245] leading-relaxed">
+              Cocok untuk petani garam perorangan, demplot kelompok tani, atau penataan modular pada petak tambak dengan panjang lahan terbatas.
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-[#364239] border-t border-[#efece4] pt-4">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Ukuran Modul:</strong> Lebar 4 m × Panjang 12 m × Tinggi puncak ±2,0–2,3 m</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Rangka Anti-Korosi:</strong> Pipa lengkung PVC heavy-duty atau galvanis coated pesisir</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Atap Plastik UV:</strong> Plastik UV 200 mikron 14% tahan panas &amp; radiasi pantai</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Alas Meja Garam:</strong> Geomembrane HDPE hitam 0,5 mm higienis anti-rembes</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Aksesoris Lengkap:</strong> Pengunci profil lock / spring clip &amp; bukaan ventilasi uap</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+            <a
+              href={wa4x12Url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-[#064e3b] hover:bg-[#047857] text-[#edeae1] font-bold text-sm transition-colors"
+            >
+              <span>Tanya Biaya Paket 4×12 m via WA</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Paket 4x24 -->
+        <div class="bg-white border-2 border-[#064e3b] rounded-lg overflow-hidden flex flex-col justify-between relative">
+          <div class="p-6 sm:p-8 space-y-5">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 rounded-sm text-[11px] font-bold uppercase tracking-wider bg-[#064e3b] text-[#edeae1]">
+                  Favorit Koperasi &amp; Komersial
+                </span>
+                <h3 class="text-2xl font-extrabold text-[#1b2819] mt-2">
+                  Tunnel Garam 4 × 24 Meter
+                </h3>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-[11px] uppercase font-semibold text-[#637066]">Luas Meja</div>
+                <div class="font-mono text-2xl font-extrabold text-[#064e3b]">96 m²</div>
+              </div>
+            </div>
+
+            <p class="text-sm text-[#485245] leading-relaxed">
+              Kapasitas produksi 2× lipat dibanding modul 4×12 m dengan efisiensi biaya material per m² lebih hemat. Ideal untuk koperasi, BUMDes, dan tambak komersial.
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-[#364239] border-t border-[#efece4] pt-4">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Ukuran Modul:</strong> Lebar 4 m × Panjang 24 m × Tinggi puncak ±2,0–2,3 m</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Rangka + Brasing Angin:</strong> Pipa lengkung anti-korosi dengan penguat angin pantai</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Atap Full Span:</strong> Plastik UV 200 mikron 14% utuh sepanjang bentang 24 meter</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Alas Full Meja:</strong> Geomembrane HDPE 0,5 mm rapat menampung air tua</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#064e3b] font-bold mt-0.5">&#10003;</span>
+                <span><strong>Siap Klaster Massal:</strong> Tata letak seragam untuk pembangunan 5 hingga 50+ unit berjajar</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+            <a
+              href={wa4x24Url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-[#a34e0f] hover:bg-[#873d08] text-white font-bold text-sm transition-colors"
+            >
+              <span>Tanya Biaya Paket 4×24 m via WA</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabel Perbandingan Teknis -->
+    <section class="border-t border-[#dedad0] pt-12 space-y-5">
+      <div>
+        <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">Perbandingan Spesifikasi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight mt-1">
+          Tabel Komparasi Tunnel Garam 4×12 m, 4×24 m, dan Meja Tambak Terbuka
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto border border-[#dedad0] rounded-lg bg-white">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-[#064e3b] text-[#edeae1]">
+              <th class="p-4 font-bold">Aspek Perbandingan</th>
+              <th class="p-4 font-bold">Tunnel Garam 4×12 m</th>
+              <th class="p-4 font-bold">Tunnel Garam 4×24 m</th>
+              <th class="p-4 font-bold">Tambak Terbuka Biasa</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#dedad0] text-[#364239]">
+            <tr>
+              <td class="p-4 font-semibold text-[#1b2819]">Luas Area Kristalisasi</td>
+              <td class="p-4 font-mono">48 m²</td>
+              <td class="p-4 font-mono font-bold text-[#064e3b]">96 m²</td>
+              <td class="p-4">Tergantung petak lahan</td>
+            </tr>
+            <tr class="bg-[#f4f1ea]/60">
+              <td class="p-4 font-semibold text-[#1b2819]">Produksi Saat Musim Hujan</td>
+              <td class="p-4">Tetap panen (terlindung penuh)</td>
+              <td class="p-4">Tetap panen (terlindung penuh)</td>
+              <td class="p-4 text-[#637066]">Berhenti / air tua encer</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-[#1b2819]">Suhu Ruang Penguapan</td>
+              <td class="p-4 font-mono">45°C – 55°C</td>
+              <td class="p-4 font-mono">45°C – 55°C</td>
+              <td class="p-4 text-[#637066]">±32°C – 36°C</td>
+            </tr>
+            <tr class="bg-[#f4f1ea]/60">
+              <td class="p-4 font-semibold text-[#1b2819]">Mutu &amp; Kebersihan Garam</td>
+              <td class="p-4">Putih kristal K1 (NaCl 95%–98%)</td>
+              <td class="p-4">Putih kristal K1 (NaCl 95%–98%)</td>
+              <td class="p-4 text-[#637066]">Mudah kotor debu &amp; tanah</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-[#1b2819]">Rekomendasi Pengguna</td>
+              <td class="p-4">Petani mandiri &amp; unit percontohan</td>
+              <td class="p-4">Koperasi garam &amp; tambak komersial</td>
+              <td class="p-4 text-[#637066]">Produksi musiman saja</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Alur Kerja -->
+    <section class="border-t border-[#dedad0] pt-12 space-y-6">
+      <div>
+        <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">Proses Pemesanan Transparan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight mt-1">
+          4 Langkah Mudah Pembuatan Tunnel Garam Bersama Agrokomplek Cemerlang
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div class="bg-[#f4f1ea] border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-sm text-xs font-mono font-bold bg-white text-[#064e3b] border border-[#dedad0]">01</span>
+          <h3 class="font-bold text-[#1b2819] text-base">Konsultasi &amp; Rincian RAB</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Informasikan pilihan ukuran 4×12 m atau 4×24 m, jumlah unit, dan lokasi tambak agar kami susunkan rincian RAB transparan.
+          </p>
+        </div>
+
+        <div class="bg-[#f4f1ea] border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-sm text-xs font-mono font-bold bg-white text-[#064e3b] border border-[#dedad0]">02</span>
+          <h3 class="font-bold text-[#1b2819] text-base">Persiapan Paket Material</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Penyiapan rangka lengkung anti-korosi, plastik UV 200 mikron, geomembrane HDPE, dan pengunci profil lock dari gudang Malang.
+          </p>
+        </div>
+
+        <div class="bg-[#f4f1ea] border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-sm text-xs font-mono font-bold bg-white text-[#064e3b] border border-[#dedad0]">03</span>
+          <h3 class="font-bold text-[#1b2819] text-base">Pengiriman ke Lokasi</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Ekspedisi kargo darat maupun laut ke Madura, Pantura Jawa, Bali, NTB/NTT, Sulawesi, dan sentra garam seluruh Indonesia.
+          </p>
+        </div>
+
+        <div class="bg-[#f4f1ea] border border-[#dedad0] p-6 rounded-lg space-y-2.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-sm text-xs font-mono font-bold bg-white text-[#064e3b] border border-[#dedad0]">04</span>
+          <h3 class="font-bold text-[#1b2819] text-base">Pemasangan &amp; Serah Terima</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Perakitan rangka, pemasangan atap UV &amp; geomembrane meja, serta pengecekan kekuatan struktur sebelum serah terima siap panen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internal Links -->
+    <section class="border-t border-[#dedad0] pt-12 space-y-6">
+      <div>
+        <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">Material &amp; Dokumentasi Terkait</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight mt-1">
+          Komponen Utama &amp; Referensi Lapangan Tunnel Garam
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <a href="/produk/plastik-uv-greenhouse-14/" class="bg-white border border-[#dedad0] hover:border-[#064e3b] rounded-lg p-5 space-y-2 transition-colors group">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#064e3b]">Katalog Material</span>
+          <h3 class="font-bold text-[#1b2819] text-base group-hover:text-[#064e3b] transition-colors">Plastik UV 200 Mikron 14%</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Atap pelindung anti-getas dengan transmisi panas optimal untuk mempercepat kristalisasi garam di pesisir.
+          </p>
+        </a>
+
+        <a href="/proyek/tunnel-garam-pesisir-madura/" class="bg-white border border-[#dedad0] hover:border-[#064e3b] rounded-lg p-5 space-y-2 transition-colors group">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#064e3b]">Portofolio Proyek</span>
+          <h3 class="font-bold text-[#1b2819] text-base group-hover:text-[#064e3b] transition-colors">Tunnel Garam Pesisir Madura</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Contoh pengerjaan fasilitas rumah prisma garam modular dengan rangka anti-korosi dan meja geomembrane HDPE.
+          </p>
+        </a>
+
+        <a href="/artikel/panduan-konstruksi-tunnel-garam/" class="bg-white border border-[#dedad0] hover:border-[#064e3b] rounded-lg p-5 space-y-2 transition-colors group">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#064e3b]">Panduan Teknis</span>
+          <h3 class="font-bold text-[#1b2819] text-base group-hover:text-[#064e3b] transition-colors">Panduan Konstruksi Tunnel Garam</h3>
+          <p class="text-xs sm:text-sm text-[#485245] leading-relaxed">
+            Pelajari prinsip efek rumah kaca, spesifikasi anti-asam air laut, dan tips perawatan meja kristalisasi garam.
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQ Section (SEO + AEO) -->
+    <section class="border-t border-[#dedad0] pt-12 space-y-6">
+      <div class="max-w-3xl space-y-2">
+        <span class="text-xs font-bold text-[#064e3b] uppercase tracking-wider block">FAQ Tunnel Garam</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1b2819] tracking-tight">
+          Pertanyaan yang Sering Diajukan Tentang Tunnel Garam 4×12 &amp; 4×24
+        </h2>
+      </div>
+
+      <div class="max-w-4xl space-y-3">
+        {tunnelFaqs.map((faq, i) => (
+          <details class="group rounded-lg bg-white border border-[#dedad0] overflow-hidden transition-all hover:border-[#064e3b]/50 open:border-[#064e3b]">
+            <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer select-none text-left list-none font-bold text-sm sm:text-base text-[#1b2819] group-hover:text-[#064e3b] transition-colors">
+              <span class="flex items-center gap-3">
+                <span class="font-mono text-[#064e3b] text-xs font-bold">0{i + 1}.</span>
+                <span>{faq.question}</span>
+              </span>
+              <span class="w-7 h-7 rounded-sm bg-[#e4e5da] flex items-center justify-center shrink-0 text-[#064e3b] transition-transform duration-200 group-open:rotate-180">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="px-5 pb-5 pt-2 text-xs sm:text-sm text-[#485245] leading-relaxed border-t border-[#efece4]">
+              {faq.answer}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="p-8 sm:p-12 rounded-xl bg-[#064e3b] text-[#edeae1] space-y-5 border border-[#047857]/60">
+      <div class="max-w-3xl space-y-3">
+        <span class="inline-block px-3 py-1 rounded-sm text-xs font-bold uppercase tracking-wider bg-[#047857]/50 text-emerald-100 border border-[#047857]">
+          Konsultasi Gratis • Kirim &amp; Pasang Seluruh Indonesia
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#edeae1]">
+          Rencanakan Pembangunan Tunnel Garam 4×12 m atau 4×24 m Bersama Kami
+        </h2>
+        <p class="text-sm text-[#dedad0] leading-relaxed">
+          Konsultasikan kebutuhan jumlah unit, lokasi tambak, dan pilihan paket (material siap rakit atau terima beres terpasang) langsung melalui WhatsApp tim Agrokomplek Cemerlang.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <a
+          href={wa4x12Url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#efebe2] hover:bg-white text-[#1b2819] font-bold text-sm transition-colors"
+        >
+          <span>Tanya Paket 4×12 m (48 m²)</span>
+        </a>
+        <a
+          href={wa4x24Url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#a34e0f] hover:bg-[#873d08] text-white font-bold text-sm transition-colors"
+        >
+          <span>Tanya Paket 4×24 m (96 m²)</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>

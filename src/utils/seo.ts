@@ -480,3 +480,50 @@ export function getContactPageSchema() {
     },
   };
 }
+
+export function getTunnelGaramServiceSchema() {
+  const pageUrl = `${CANONICAL_BASE}/jasa/tunnel-garam/`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${pageUrl}#service`,
+    name: 'Jasa Pembuatan Tunnel Garam & Rumah Prisma Garam Ukuran 4x12 m dan 4x24 m',
+    alternateName: [
+      'Jasa Pembuatan Tunnel Garam',
+      'Paket Rumah Prisma Garam',
+      'Greenhouse Kristalisasi Garam',
+      'Tunnel Garam 4x12 dan 4x24 Meter',
+    ],
+    serviceType: 'Jasa Pembuatan Tunnel Garam & Suplai Material Pesisir',
+    provider: { '@id': `${CANONICAL_BASE}/#business` },
+    image: `${CANONICAL_BASE}/images/greenhouse/tunnel-garam-greenhouse.webp`,
+    url: pageUrl,
+    areaServed: [
+      { '@type': 'AdministrativeArea', name: 'Jawa Timur' },
+      { '@type': 'Country', name: 'Indonesia' },
+    ],
+    description: 'Layanan pembuatan tunnel garam (rumah prisma garam) dan suplai material lengkap ukuran standar 4x12 meter dan 4x24 meter untuk kelompok tani, koperasi, dan tambak garam pesisir di seluruh Indonesia.',
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Paket Ukuran Standar Tunnel Garam Agrokomplek Cemerlang',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Paket Tunnel Garam Standar 4x12 Meter (48 m²)',
+            description: 'Paket lengkap rangka lengkung tahan korosi, plastik UV 200 mikron, dan geomembrane HDPE untuk petani garam mandiri maupun unit percontohan kelompok tani.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Paket Tunnel Garam Komersial 4x24 Meter (96 m²)',
+            description: 'Paket skala produksi 96 m² dengan struktur penguat angin pantai dan sirkulasi uap terarah untuk koperasi dan tambak garam intensif sepanjang tahun.',
+          },
+        },
+      ],
+    },
+  };
+}
