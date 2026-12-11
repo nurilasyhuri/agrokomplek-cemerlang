@@ -10,8 +10,6 @@ heroImage: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=fo
 featured: false
 ---
 
-# SOP Reklamasi pH Tanah Masam & Pemulihan Tanah Rusak Menggunakan Asam Humat di Nganjuk: Solusi Teruji Petani Modern
-
 Sektor pertanian dan agribisnis di kawasan **Nganjuk, Jawa Timur**—terutama pada sentra **Bagor, Sukomoro & Rejoso**—menghadapi tantangan budidaya yang unik. Berada di atas **tanah aluvial lempung endapan sungai Brantas**, petani setempat mengandalkan komoditas utama berupa **sentra produksi bawang merah utama Jawa Timur dan padi palawija**. Pengelolaan lahan yang salah, serangan hama tular tanah, serta pemborosan pupuk kimia konvensional kerap menekan margin keuntungan petani di tengah fluktuasi harga pasar.
 
 **Agrokomplek Cemerlang** hadir mendampingi petani dan pelaku usaha agribisnis di kawasan **Nganjuk** dengan teknologi pertanian presisi dan penyediaan saprodi teruji, salah satunya melalui panduan **sop reklamasi ph tanah masam & pemulihan tanah rusak menggunakan asam humat**.

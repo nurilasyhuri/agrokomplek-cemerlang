@@ -297,8 +297,6 @@ heroImage: '${archetype.heroImage}'
 featured: false
 ---
 
-# ${title}
-
 ${intro}
 
 ---

@@ -10,8 +10,6 @@ heroImage: 'https://images.unsplash.com/photo-1592417817098-8f3d6910985b?auto=fo
 featured: false
 ---
 
-# Manajemen Nutrisi AB Mix & Kalibrasi EC Meter Hidroponik Melon & Sayur Daun di Kediri & Blitar: Solusi Teruji Petani Modern
-
 Sektor pertanian dan agribisnis di kawasan **Kediri & Blitar, Jawa Timur**—terutama pada sentra **Pare, Kepung, Nglegok & Gandusari**—menghadapi tantangan budidaya yang unik. Berada di atas **endapan pasir lanau vulkanik Gunung Kelud berporositas tinggi**, petani setempat mengandalkan komoditas utama berupa **sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur**. Pengelolaan lahan yang salah, serangan hama tular tanah, serta pemborosan pupuk kimia konvensional kerap menekan margin keuntungan petani di tengah fluktuasi harga pasar.
 
 **Agrokomplek Cemerlang** hadir mendampingi petani dan pelaku usaha agribisnis di kawasan **Kediri & Blitar** dengan teknologi pertanian presisi dan penyediaan saprodi teruji, salah satunya melalui panduan **manajemen nutrisi ab mix & kalibrasi ec meter hidroponik melon & sayur daun**.

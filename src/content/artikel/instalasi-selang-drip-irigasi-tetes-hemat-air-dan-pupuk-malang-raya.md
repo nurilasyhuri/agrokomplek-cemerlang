@@ -10,8 +10,6 @@ heroImage: 'https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=fo
 featured: false
 ---
 
-# Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Malang Raya: Solusi Teruji Petani Modern
-
 Sektor pertanian dan agribisnis di kawasan **Malang Raya, Jawa Timur**—terutama pada sentra **Batu, Pujon & Karangploso**—menghadapi tantangan budidaya yang unik. Berada di atas **tanah andosol vulkanik subur lereng Gunung Arjuno-Panderman**, petani setempat mengandalkan komoditas utama berupa **sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik**. Pengelolaan lahan yang salah, serangan hama tular tanah, serta pemborosan pupuk kimia konvensional kerap menekan margin keuntungan petani di tengah fluktuasi harga pasar.
 
 **Agrokomplek Cemerlang** hadir mendampingi petani dan pelaku usaha agribisnis di kawasan **Malang Raya** dengan teknologi pertanian presisi dan penyediaan saprodi teruji, salah satunya melalui panduan **instalasi selang drip irigasi tetes presisi hemat air & tenaga kerja**.

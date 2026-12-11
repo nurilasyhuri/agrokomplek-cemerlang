@@ -8,8 +8,6 @@ tags: ["asam humat","humic acid","kesuburan tanah","tanah liat keras","ktk tanah
 heroImage: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80'
 ---
 
-# Aplikasi Asam Humat (Humic Acid) Dosis Tepat untuk Menggemburkan Tanah Liat Keras
-
 Lahan pertanian yang telah dipupuk kimia anorganik sintetis (seperti urea dan ZA) selama bertahun-tahun tanpa asupan bahan organik rutin hampir pasti mengalami fenomena pemadatan tanah (*soil compaction*). Di lapangan, tanah liat lempung menjadi sekeras batu bata saat musim kemarau dan menjadi bubur lengket tanpa aerasi saat musim hujan. Kondisi ini membuat akar tanaman tercekik kekurangan oksigen, air irigasi tertahan di permukaan (*run-off*), dan pupuk NPK mahal yang ditabur terikat kovalen oleh ion aluminium dan besi bebas sehingga tidak dapat diserap tanaman.
 
 Penggunaan **asam humat (potassium humate berkadar humic acid > 60%)** adalah akselerator biologis tercepat untuk memecah agregat tanah liat yang padat, meningkatkan Kapasitas Tukar Kation (KTK / CEC), dan memulihkan porositas biologis tanah tanpa perlu mendatangkan puluhan ton kotoran hewan mentah.

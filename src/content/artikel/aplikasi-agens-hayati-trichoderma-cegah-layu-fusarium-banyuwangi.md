@@ -10,8 +10,6 @@ heroImage: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=fo
 featured: false
 ---
 
-# Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Banyuwangi: Solusi Teruji Petani Modern
-
 Sektor pertanian dan agribisnis di kawasan **Banyuwangi, Jawa Timur**—terutama pada sentra **Genteng, Songgon & Cluring**—menghadapi tantangan budidaya yang unik. Berada di atas **tanah vulkanik Ijen-Raung kaya hara organik**, petani setempat mengandalkan komoditas utama berupa **buah naga organik, jeruk siam, semangka, dan cabai jamu**. Pengelolaan lahan yang salah, serangan hama tular tanah, serta pemborosan pupuk kimia konvensional kerap menekan margin keuntungan petani di tengah fluktuasi harga pasar.
 
 **Agrokomplek Cemerlang** hadir mendampingi petani dan pelaku usaha agribisnis di kawasan **Banyuwangi** dengan teknologi pertanian presisi dan penyediaan saprodi teruji, salah satunya melalui panduan **aplikasi agens hayati trichoderma & gliocladium basmi layu fusarium tanah**.

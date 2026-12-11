@@ -26,21 +26,85 @@ const {
 const siteName = 'Agrokomplek Cemerlang';
 const domain = 'https://agrokomplekcemerlang.com';
 
-// Strictly strip any pipe symbols, em-dashes, and raw &amp; from title and description
-const sanitizedRawTitle = title
-  .replace(/&amp;/g, 'dan')
-  .replace(/\s*\|\s*/g, ' - ')
-  .replace(/\s*—\s*/g, ' - ')
-  .trim();
-const formattedTitle = sanitizedRawTitle.includes(siteName) || sanitizedRawTitle.includes('Agrokomplek')
-  ? sanitizedRawTitle
-  : `${sanitizedRawTitle} - ${siteName}`;
+// Strictly strip any pipe symbols, em-dashes, and ampersands from title and description
+const DANGLING_WORDS = new Set([
+  'di', 'dan', 'untuk', 'yang', 'dengan', 'serta', 'atau', 'ke', 'dari',
+  'pada', 'dalam', 'bagi', 'vs', 'oleh', 'agar', 'sebagai', 'hingga', 'secara',
+]);
 
-const sanitizedDescription = description
-  .replace(/&amp;/g, 'dan')
-  .replace(/\s*\|\s*/g, ', ')
-  .replace(/\s*—\s*/g, ' - ')
-  .trim();
+function normalizeText(input: string, pipeReplacement: string): string {
+  return input
+    .replace(/\s*(?:&amp;|&#38;|&)\s*/g, ' dan ')
+    .replace(/\s*\|\s*/g, pipeReplacement)
+    .replace(/\s*—\s*/g, ' - ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function clampWords(text: string, maxLen: number): string {
+  if (text.length <= maxLen) return text;
+  const cut = text.slice(0, maxLen + 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  let words = (lastSpace > 0 ? cut.slice(0, lastSpace) : text.slice(0, maxLen))
+    .replace(/[\s,.;:\-–—/(]+$/g, '')
+    .split(' ')
+    .filter(Boolean);
+  while (words.length > 2 && DANGLING_WORDS.has(words[words.length - 1].toLowerCase())) {
+    words.pop();
+  }
+  return words.join(' ').replace(/[\s,.;:\-–—/(]+$/g, '');
+}
+
+function fitPrefixWithLocation(prefix: string, maxLen: number): string {
+  if (prefix.length <= maxLen) return prefix;
+  const locMatch = prefix.match(/^(.+?)\s+(di\s+[^-:|]+)$/i);
+  if (locMatch) {
+    const loc = ` ${locMatch[2].trim()}`;
+    if (loc.length < maxLen - 16) {
+      const topic = clampWords(locMatch[1].trim(), maxLen - loc.length);
+      return `${topic}${loc}`;
+    }
+  }
+  return clampWords(prefix, maxLen);
+}
+
+function fitSeoTitle(raw: string, brand: string): string {
+  const clean = normalizeText(raw, ' - ');
+  const suffix = ` - ${brand}`;
+  let prefix = clean;
+  if (clean.endsWith(suffix)) {
+    prefix = clean.slice(0, -suffix.length).trim();
+  } else if (clean.includes(brand)) {
+    // Already contains brand name without standard suffix
+    return clean.length <= 70 ? clean : clampWords(clean, 70);
+  }
+  const maxPrefixLen = 70 - suffix.length; // 46 chars for " - Agrokomplek Cemerlang"
+  let fittedPrefix = fitPrefixWithLocation(prefix, maxPrefixLen);
+  if (fittedPrefix.length + suffix.length < 55) {
+    const pad = ' Pertanian Malang';
+    if (fittedPrefix.length + pad.length + suffix.length <= 70) {
+      fittedPrefix = `${fittedPrefix}${pad}`;
+    }
+  }
+  return `${fittedPrefix}${suffix}`;
+}
+
+function fitSeoDescription(raw: string, brand: string): string {
+  let clean = normalizeText(raw, ', ').replace(/\.+$/g, '').trim();
+  if (clean.length + 1 > 155) {
+    clean = clampWords(clean, 154);
+  }
+  let desc = `${clean}.`;
+  if (desc.length < 120) {
+    const extra = ` Konsultasi teknis dan pengadaan material tersedia di ${brand}.`;
+    const combined = `${desc}${extra}`.replace(/\.+$/g, '');
+    desc = `${combined.length + 1 > 155 ? clampWords(combined, 154) : combined}.`;
+  }
+  return desc;
+}
+
+const formattedTitle = fitSeoTitle(title, siteName);
+const sanitizedDescription = fitSeoDescription(description, siteName);
 
 // Authoritative Absolute Image URL
 const fullImageUrl = image.startsWith('http')

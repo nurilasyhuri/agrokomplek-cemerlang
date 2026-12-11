@@ -8,8 +8,6 @@ tags: ["bioflok nila","kolam terpal bulat","probiotik bacillus","budidaya nila m
 heroImage: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80'
 ---
 
-# Manajemen Bioflok Kolam Terpal Ikan Nila dengan Kultur Bakteri Bacillus
-
 Budidaya ikan nila (*Oreochromis niloticus*) sistem bioflok di kolam terpal bulat menjadi primadona bisnis perikanan air tawar perkotaan karena mampu menghasilkan padat tebar tinggi (hingga 100–120 ekor per m³) dengan angka konversi pakan (FCR) serendah 1.0–1.1. Prinsip dasar bioflok adalah mengubah limbah metabolisme beracun (amonia dan feses ikan) menjadi gumpalan biomassa mikroba padat protein (*floc*) yang dapat dimakan kembali oleh ikan nila.
 
 Namun kegagalan paling sering dialami pembudidaya pemula adalah **kematian massal akibat kolam meledak amonia (*nitrite spike*) atau mati lemas di malam hari**. Hal ini terjadi karena bakteri heterotrof tidak aktif akibat salah hitung rasio Karbon-Nitrogen (C/N ratio) atau suplai aerasi yang drop.

@@ -10,8 +10,6 @@ heroImage: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=forma
 featured: false
 ---
 
-# Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Nganjuk: Solusi Teruji Petani Modern
-
 Sektor pertanian dan agribisnis di kawasan **Nganjuk, Jawa Timur**—terutama pada sentra **Bagor, Sukomoro & Rejoso**—menghadapi tantangan budidaya yang unik. Berada di atas **tanah aluvial lempung endapan sungai Brantas**, petani setempat mengandalkan komoditas utama berupa **sentra produksi bawang merah utama Jawa Timur dan padi palawija**. Pengelolaan lahan yang salah, serangan hama tular tanah, serta pemborosan pupuk kimia konvensional kerap menekan margin keuntungan petani di tengah fluktuasi harga pasar.
 
 **Agrokomplek Cemerlang** hadir mendampingi petani dan pelaku usaha agribisnis di kawasan **Nganjuk** dengan teknologi pertanian presisi dan penyediaan saprodi teruji, salah satunya melalui panduan **penerapan teknologi bioflok kolam ikan nila & lele efisiensi pakan fcr rendah**.
