@@ -5,7 +5,7 @@ description: 'Panduan praktis bioflok ikan nila dan lele di wilayah Banyuwangi, 
 publishDate: '6 Desember 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Perikanan & Peternakan'
-tags: ['pertanian banyuwangi', 'bioflok ikan nila dan lele', 'bioflok nila', 'bioflok lele', 'probiotik bacillus', 'fcr pakan ikan', 'kolam terpal bulat']
+tags: ['pertanian banyuwangi', 'bioflok ikan nila dan lele', 'bioflok nila', 'bioflok lele', 'probiotik bacillus', 'fcr pakan ikan', 'kolam terpal bulat', 'jual kolam terpal bioflok', 'supplier peralatan tambak ikan', 'harga terpal hdpe kolam', 'jasa pembuatan kolam bioflok']
 heroImage: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -120,3 +120,22 @@ Maksimalkan hasil panen kebun dan kolam Anda di wilayah **Banyuwangi** bersama t
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Kolam Terpal Bioflok, Peralatan Tambak & Harga Paket Budidaya
+
+Butuh **supplier kolam terpal bioflok**, **jual terpal HDPE & aerator tambak**, atau **jasa pembuatan kolam budidaya ikan**? **Agrokomplek Cemerlang** menyediakan paket perlengkapan perikanan lengkap dan tahan lama untuk skala UMKM hingga komersial.
+
+- **Jual Kolam Terpal Bulat & Kotak Berkualitas**: Lengkap dengan rangka wiremesh, pipa pembuangan, dan sistem aerasi.
+- **Supplier Peralatan Tambak & Bioflok**: Tersedia blower, selang uniring, probiotik, dan alat ukur kualitas air.
+- **Harga Paket Budidaya Ikan Transparan**: Siap kirim ke seluruh Indonesia dengan panduan pemasangan praktis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga paket kolam terpal bioflok siap pasang?**
+Harga paket bioflok bergantung pada diameter kolam (D2–D5), ketebalan terpal, serta kelengkapan rangka dan aerator. Hubungi kami untuk daftar harga paket terbaru.
+
+**Apakah tersedia pengiriman paket kolam dan peralatan tambak ke luar Jawa?**
+Ya, kami bekerja sama dengan ekspedisi kargo darat dan laut untuk pengiriman aman ke seluruh wilayah Indonesia.

@@ -5,7 +5,7 @@ description: 'Panduan praktis irigasi tetes selang drip di wilayah Kediri & Blit
 publishDate: '24 November 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Perlengkapan Pertanian'
-tags: ['pertanian kediri & blitar', 'irigasi tetes selang drip', 'irigasi tetes', 'selang drip pertanian', 'fertigasi presisi', 'disc filter irigasi', 'venturi injector']
+tags: ['pertanian kediri & blitar', 'irigasi tetes selang drip', 'irigasi tetes', 'selang drip pertanian', 'fertigasi presisi', 'disc filter irigasi', 'venturi injector', 'jual selang drip irigasi', 'jasa instalasi irigasi tetes', 'harga selang drip per roll', 'supplier alat irigasi pertanian']
 heroImage: 'https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -120,3 +120,22 @@ Maksimalkan hasil panen kebun dan kolam Anda di wilayah **Kediri & Blitar** bers
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Selang Drip, Jasa Instalasi & Harga Sistem Irigasi Tetes
+
+Membutuhkan **supplier selang drip irigasi tetes**, **jasa instalasi sistem fertigasi**, atau **paket irigasi pertanian siap pasang**? **Agrokomplek Cemerlang** menyediakan selang drip, emitter, disc filter, venturi injector, hingga layanan desain & pemasangan ke seluruh Indonesia.
+
+- **Jual Selang Drip & Aksesoris Irigasi Lengkap**: Tersedia berbagai ketebalan dan jarak lubang emitter sesuai komoditas.
+- **Jasa Desain & Instalasi Irigasi Tetes Lahan/Greenhouse**: Perhitungan debit dan tekanan air presisi agar penyiraman merata.
+- **Harga Grosir Saprodi & Pengiriman Nasional**: Melayani pembelian eceran petani, kelompok tani, hingga proyek agribisnis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga selang drip irigasi tetes per roll dan paket instalasinya?**
+Harga selang drip bervariasi berdasarkan ketebalan mikron, panjang roll, dan aksesoris filter/pompa yang dibutuhkan. Hubungi Agrokomplek Cemerlang untuk estimasi RAB sesuai luas lahan Anda.
+
+**Apakah tersedia layanan konsultasi layout dan pemasangan irigasi tetes?**
+Ya, tim teknis kami membantu perhitungan kebutuhan pipa, pompa, dan skema instalasi agar efisiensi air serta pupuk mencapai hasil maksimal.

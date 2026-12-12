@@ -5,7 +5,7 @@ description: 'Pahami perbedaan fungsi plastik UV 14%-20% (200 mikron) dan parane
 publishDate: '1 September 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Edukasi Produk'
-tags: ['Plastik UV', 'Paranet', 'Perlengkapan Greenhouse', 'Shading Net', 'Saprodi Malang']
+tags: ['Plastik UV', 'Paranet', 'Perlengkapan Greenhouse', 'Shading Net', 'Saprodi Malang', 'jasa pembuatan greenhouse', 'jual plastik uv greenhouse', 'supplier paranet & insect net', 'harga bangun greenhouse per m2']
 heroImage: '/images/products/plastik-uv-greenhouse.webp'
 featured: true
 ---
@@ -51,3 +51,22 @@ Pada perkebunan modern di Indonesia (terutama di daerah dataran rendah dengan su
 Seluruh produk Plastik UV 200 mikron 14%, Paranet shading net berbagai kerapatan (roll maupun meteran), dan aksesoris spring clip tersedia ready stock di gudang **Agrokomplek Cemerlang** di Kota Malang. Kami melayani pengiriman kargo ke seluruh Indonesia.
 
 Konsultasikan kebutuhan material greenhouse Anda bersama tim kami melalui WhatsApp di **0851-8300-2070** atau pelajari estimasi biaya rancang bangun melalui [Halaman Jasa Pembuatan Greenhouse](/jasa/pembuatan-greenhouse/).
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Material Greenhouse, Plastik UV & Jasa Pembuatan Profesional
+
+Sedang mencari **jasa pembuatan greenhouse**, **supplier plastik UV 14%**, atau **jual paranet dan insect net pertanian**? **Agrokomplek Cemerlang** menyuplai material saprodi greenhouse berkualitas tinggi sekaligus layanan konsultasi pembangunan struktur siap tanam.
+
+- **Jual Plastik UV, Insect Net & Paranet Berkualitas**: Ketahanan tinggi terhadap radiasi matahari tropis dan sobekan angin.
+- **Jasa Pembuatan Greenhouse & Screenhouse Custom**: Rangka baja ringan/galvanis kokoh disesuaikan dengan kontur lahan dan komoditas.
+- **Harga Material & Paket Bangun Kompetitif**: Pengiriman aman ke seluruh provinsi dengan dukungan teknis budidaya.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pembuatan greenhouse dan material plastik UV?**
+Biaya tergantung luas bangunan, spesifikasi rangka, ketebalan plastik UV (150–200 mikron), dan fitur irigasi. Konsultasikan target luas lahan Anda untuk mendapatkan penawaran harga rinci.
+
+**Apakah bisa membeli material plastik UV, paranet, dan klip saja tanpa jasa bangun?**
+Tentu bisa. Agrokomplek Cemerlang melayani pembelian material saprodi greenhouse secara eceran maupun grosir proyek.

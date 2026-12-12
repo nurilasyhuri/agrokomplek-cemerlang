@@ -4,7 +4,7 @@ description: 'Panduan teknis memasang profil lock C dan kawat zigzag spring clip
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Perlengkapan Greenhouse'
-tags: ['Spring Clip', 'Profil Lock', 'Perlengkapan Greenhouse', 'Plastik UV', 'Rangka Greenhouse']
+tags: ['Spring Clip', 'Profil Lock', 'Perlengkapan Greenhouse', 'Plastik UV', 'Rangka Greenhouse', 'jasa pembuatan greenhouse', 'jual plastik uv greenhouse', 'supplier paranet & insect net', 'harga bangun greenhouse per m2']
 heroImage: '/images/products/spring-clip.webp'
 featured: false
 ---
@@ -67,3 +67,22 @@ Lengkapi instalasi greenhouse Anda dengan sistem pengunci terstandar:
 
 - **WhatsApp CS:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Agrokomplek%20Cemerlang,%20saya%20ingin%20pesan%20spring%20clip%20profil%20lock)
 - **Produk Terkait:** [Lihat Spring Clip Profil Lock](/produk/spring-clip-profil-lock/) | [Plastik UV 200 Mikron](/produk/plastik-uv-greenhouse-14/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Material Greenhouse, Plastik UV & Jasa Pembuatan Profesional
+
+Sedang mencari **jasa pembuatan greenhouse**, **supplier plastik UV 14%**, atau **jual paranet dan insect net pertanian**? **Agrokomplek Cemerlang** menyuplai material saprodi greenhouse berkualitas tinggi sekaligus layanan konsultasi pembangunan struktur siap tanam.
+
+- **Jual Plastik UV, Insect Net & Paranet Berkualitas**: Ketahanan tinggi terhadap radiasi matahari tropis dan sobekan angin.
+- **Jasa Pembuatan Greenhouse & Screenhouse Custom**: Rangka baja ringan/galvanis kokoh disesuaikan dengan kontur lahan dan komoditas.
+- **Harga Material & Paket Bangun Kompetitif**: Pengiriman aman ke seluruh provinsi dengan dukungan teknis budidaya.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pembuatan greenhouse dan material plastik UV?**
+Biaya tergantung luas bangunan, spesifikasi rangka, ketebalan plastik UV (150–200 mikron), dan fitur irigasi. Konsultasikan target luas lahan Anda untuk mendapatkan penawaran harga rinci.
+
+**Apakah bisa membeli material plastik UV, paranet, dan klip saja tanpa jasa bangun?**
+Tentu bisa. Agrokomplek Cemerlang melayani pembelian material saprodi greenhouse secara eceran maupun grosir proyek.

@@ -5,7 +5,7 @@ description: 'Panduan lengkap cara memasang selang drip irigasi 16mm di bawah mu
 publishDate: '8 September 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Panduan Budidaya'
-tags: ['Irigasi Drip', 'Selang Drip 16mm', 'Fertigasi', 'Budidaya Cabai', 'Melon Hidroponik']
+tags: ['Irigasi Drip', 'Selang Drip 16mm', 'Fertigasi', 'Budidaya Cabai', 'Melon Hidroponik', 'jual selang drip irigasi', 'jasa instalasi irigasi tetes', 'harga selang drip per roll', 'supplier alat irigasi pertanian']
 heroImage: '/images/artikel/irigasi-drip-kebun.webp'
 featured: true
 ---
@@ -65,3 +65,22 @@ Gunakan pelubang mulsa panas pada titik-titik tepat di atas atau di samping titi
 3. **Larutkan Pupuk Sempurna:** Pastikan pupuk yang digunakan 100% larut dalam air (*water-soluble*) tanpa residu ampas kasar sebelum dimasukkan ke dalam tangki fertigasi.
 
 Untuk konsultasi kebutuhan paket instalasi irigasi fertigasi lengkap bagi kebun terbuka maupun greenhouse, hubungi tim **Agrokomplek Cemerlang** melalui WhatsApp di **0851-8300-2070** atau kunjungi katalog kami di [Perlengkapan Pertanian & Irigasi](/produk/perlengkapan-pertanian/).
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Selang Drip, Jasa Instalasi & Harga Sistem Irigasi Tetes
+
+Membutuhkan **supplier selang drip irigasi tetes**, **jasa instalasi sistem fertigasi**, atau **paket irigasi pertanian siap pasang**? **Agrokomplek Cemerlang** menyediakan selang drip, emitter, disc filter, venturi injector, hingga layanan desain & pemasangan ke seluruh Indonesia.
+
+- **Jual Selang Drip & Aksesoris Irigasi Lengkap**: Tersedia berbagai ketebalan dan jarak lubang emitter sesuai komoditas.
+- **Jasa Desain & Instalasi Irigasi Tetes Lahan/Greenhouse**: Perhitungan debit dan tekanan air presisi agar penyiraman merata.
+- **Harga Grosir Saprodi & Pengiriman Nasional**: Melayani pembelian eceran petani, kelompok tani, hingga proyek agribisnis.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga selang drip irigasi tetes per roll dan paket instalasinya?**
+Harga selang drip bervariasi berdasarkan ketebalan mikron, panjang roll, dan aksesoris filter/pompa yang dibutuhkan. Hubungi Agrokomplek Cemerlang untuk estimasi RAB sesuai luas lahan Anda.
+
+**Apakah tersedia layanan konsultasi layout dan pemasangan irigasi tetes?**
+Ya, tim teknis kami membantu perhitungan kebutuhan pipa, pompa, dan skema instalasi agar efisiensi air serta pupuk mencapai hasil maksimal.

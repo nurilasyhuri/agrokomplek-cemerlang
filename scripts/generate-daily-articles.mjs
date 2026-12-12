@@ -2,6 +2,144 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "drip|irigasi|fertigasi|selang|sprinkler",
+    "tags": [
+      "jual selang drip irigasi",
+      "jasa instalasi irigasi tetes",
+      "harga selang drip per roll",
+      "supplier alat irigasi pertanian"
+    ],
+    "h2": "Jual Selang Drip, Jasa Instalasi & Harga Sistem Irigasi Tetes",
+    "intro": "Membutuhkan **supplier selang drip irigasi tetes**, **jasa instalasi sistem fertigasi**, atau **paket irigasi pertanian siap pasang**? **Agrokomplek Cemerlang** menyediakan selang drip, emitter, disc filter, venturi injector, hingga layanan desain & pemasangan ke seluruh Indonesia.",
+    "bullets": [
+      "**Jual Selang Drip & Aksesoris Irigasi Lengkap**: Tersedia berbagai ketebalan dan jarak lubang emitter sesuai komoditas.",
+      "**Jasa Desain & Instalasi Irigasi Tetes Lahan/Greenhouse**: Perhitungan debit dan tekanan air presisi agar penyiraman merata.",
+      "**Harga Grosir Saprodi & Pengiriman Nasional**: Melayani pembelian eceran petani, kelompok tani, hingga proyek agribisnis."
+    ],
+    "faqQ1": "Berapa harga selang drip irigasi tetes per roll dan paket instalasinya?",
+    "faqA1": "Harga selang drip bervariasi berdasarkan ketebalan mikron, panjang roll, dan aksesoris filter/pompa yang dibutuhkan. Hubungi Agrokomplek Cemerlang untuk estimasi RAB sesuai luas lahan Anda.",
+    "faqQ2": "Apakah tersedia layanan konsultasi layout dan pemasangan irigasi tetes?",
+    "faqA2": "Ya, tim teknis kami membantu perhitungan kebutuhan pipa, pompa, dan skema instalasi agar efisiensi air serta pupuk mencapai hasil maksimal."
+  },
+  {
+    "pattern": "greenhouse|screenhouse|plastik uv|paranet|insect net",
+    "tags": [
+      "jasa pembuatan greenhouse",
+      "jual plastik uv greenhouse",
+      "supplier paranet & insect net",
+      "harga bangun greenhouse per m2"
+    ],
+    "h2": "Jual Material Greenhouse, Plastik UV & Jasa Pembuatan Profesional",
+    "intro": "Sedang mencari **jasa pembuatan greenhouse**, **supplier plastik UV 14%**, atau **jual paranet dan insect net pertanian**? **Agrokomplek Cemerlang** menyuplai material saprodi greenhouse berkualitas tinggi sekaligus layanan konsultasi pembangunan struktur siap tanam.",
+    "bullets": [
+      "**Jual Plastik UV, Insect Net & Paranet Berkualitas**: Ketahanan tinggi terhadap radiasi matahari tropis dan sobekan angin.",
+      "**Jasa Pembuatan Greenhouse & Screenhouse Custom**: Rangka baja ringan/galvanis kokoh disesuaikan dengan kontur lahan dan komoditas.",
+      "**Harga Material & Paket Bangun Kompetitif**: Pengiriman aman ke seluruh provinsi dengan dukungan teknis budidaya."
+    ],
+    "faqQ1": "Berapa estimasi harga pembuatan greenhouse dan material plastik UV?",
+    "faqA1": "Biaya tergantung luas bangunan, spesifikasi rangka, ketebalan plastik UV (150–200 mikron), dan fitur irigasi. Konsultasikan target luas lahan Anda untuk mendapatkan penawaran harga rinci.",
+    "faqQ2": "Apakah bisa membeli material plastik UV, paranet, dan klip saja tanpa jasa bangun?",
+    "faqA2": "Tentu bisa. Agrokomplek Cemerlang melayani pembelian material saprodi greenhouse secara eceran maupun grosir proyek."
+  },
+  {
+    "pattern": "kolam|terpal|bioflok|ikan|tambak|geomembrane",
+    "tags": [
+      "jual kolam terpal bioflok",
+      "supplier peralatan tambak ikan",
+      "harga terpal hdpe kolam",
+      "jasa pembuatan kolam bioflok"
+    ],
+    "h2": "Jual Kolam Terpal Bioflok, Peralatan Tambak & Harga Paket Budidaya",
+    "intro": "Butuh **supplier kolam terpal bioflok**, **jual terpal HDPE & aerator tambak**, atau **jasa pembuatan kolam budidaya ikan**? **Agrokomplek Cemerlang** menyediakan paket perlengkapan perikanan lengkap dan tahan lama untuk skala UMKM hingga komersial.",
+    "bullets": [
+      "**Jual Kolam Terpal Bulat & Kotak Berkualitas**: Lengkap dengan rangka wiremesh, pipa pembuangan, dan sistem aerasi.",
+      "**Supplier Peralatan Tambak & Bioflok**: Tersedia blower, selang uniring, probiotik, dan alat ukur kualitas air.",
+      "**Harga Paket Budidaya Ikan Transparan**: Siap kirim ke seluruh Indonesia dengan panduan pemasangan praktis."
+    ],
+    "faqQ1": "Berapa harga paket kolam terpal bioflok siap pasang?",
+    "faqA1": "Harga paket bioflok bergantung pada diameter kolam (D2–D5), ketebalan terpal, serta kelengkapan rangka dan aerator. Hubungi kami untuk daftar harga paket terbaru.",
+    "faqQ2": "Apakah tersedia pengiriman paket kolam dan peralatan tambak ke luar Jawa?",
+    "faqA2": "Ya, kami bekerja sama dengan ekspedisi kargo darat dan laut untuk pengiriman aman ke seluruh wilayah Indonesia."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "supplier saprodi pertanian",
+      "jual alat pertanian modern",
+      "distributor mulsa & pupuk",
+      "harga perlengkapan pertanian"
+    ],
+    "h2": "Supplier Saprodi, Jual Perlengkapan Pertanian & Konsultasi Agribisnis",
+    "intro": "Mencari **supplier saprodi pertanian terpercaya**, **jual perlengkapan budidaya modern**, atau **distributor mulsa, irigasi, dan alat pertanian**? **Agrokomplek Cemerlang** menyediakan produk pertanian teruji untuk meningkatkan produktivitas panen Anda.",
+    "bullets": [
+      "**Jual Saprodi & Alat Pertanian Lengkap**: Mulai dari mulsa plastik, selang drip, plastik UV, hingga peralatan perawatan lahan.",
+      "**Pengadaan Skala Petani, Kelompok Tani & Korporasi**: Stok terjamin dengan kualitas material teruji di lapangan.",
+      "**Harga Grosir & Dukungan Teknis Budidaya**: Konsultasi pemilihan produk sesuai jenis komoditas dan kondisi tanah daerah Anda."
+    ],
+    "faqQ1": "Bagaimana cara memesan saprodi dan perlengkapan pertanian di Agrokomplek Cemerlang?",
+    "faqA1": "Anda dapat menghubungi tim kami untuk konsultasi spesifikasi produk, perhitungan volume kebutuhan lahan, dan penawaran harga resmi sebelum pengiriman.",
+    "faqQ2": "Apakah melayani pengadaan proyek pertanian dinas atau korporasi?",
+    "faqA2": "Ya, kami melayani pembelian retail maupun pengadaan partai besar untuk proyek agribisnis, koperasi, dan perkebunan di seluruh Indonesia."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -390,7 +528,7 @@ export function generateDailyArticles(count = 1) {
 
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
-    fs.writeFileSync(filePath, item.content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(item.content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }

@@ -5,7 +5,7 @@ description: 'Panduan praktis plastik uv greenhouse insect net di wilayah Nganju
 publishDate: '3 Desember 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Perlengkapan Green House'
-tags: ['pertanian nganjuk', 'plastik uv greenhouse insect net', 'plastik uv 14 persen', 'plastik uv 200 micron', 'insect net 50 mesh', 'kasa nyamuk pertanian', 'greenhouse rangka baja']
+tags: ['pertanian nganjuk', 'plastik uv greenhouse insect net', 'plastik uv 14 persen', 'plastik uv 200 micron', 'insect net 50 mesh', 'kasa nyamuk pertanian', 'greenhouse rangka baja', 'jasa pembuatan greenhouse', 'jual plastik uv greenhouse', 'supplier paranet & insect net', 'harga bangun greenhouse per m2']
 heroImage: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -120,3 +120,22 @@ Maksimalkan hasil panen kebun dan kolam Anda di wilayah **Nganjuk** bersama tim 
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Material Greenhouse, Plastik UV & Jasa Pembuatan Profesional
+
+Sedang mencari **jasa pembuatan greenhouse**, **supplier plastik UV 14%**, atau **jual paranet dan insect net pertanian**? **Agrokomplek Cemerlang** menyuplai material saprodi greenhouse berkualitas tinggi sekaligus layanan konsultasi pembangunan struktur siap tanam.
+
+- **Jual Plastik UV, Insect Net & Paranet Berkualitas**: Ketahanan tinggi terhadap radiasi matahari tropis dan sobekan angin.
+- **Jasa Pembuatan Greenhouse & Screenhouse Custom**: Rangka baja ringan/galvanis kokoh disesuaikan dengan kontur lahan dan komoditas.
+- **Harga Material & Paket Bangun Kompetitif**: Pengiriman aman ke seluruh provinsi dengan dukungan teknis budidaya.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa estimasi harga pembuatan greenhouse dan material plastik UV?**
+Biaya tergantung luas bangunan, spesifikasi rangka, ketebalan plastik UV (150–200 mikron), dan fitur irigasi. Konsultasikan target luas lahan Anda untuk mendapatkan penawaran harga rinci.
+
+**Apakah bisa membeli material plastik UV, paranet, dan klip saja tanpa jasa bangun?**
+Tentu bisa. Agrokomplek Cemerlang melayani pembelian material saprodi greenhouse secara eceran maupun grosir proyek.
