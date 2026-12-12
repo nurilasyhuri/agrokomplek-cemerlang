@@ -74,7 +74,7 @@ Kembalikan kesuburan tanah Anda dan pangkas ketergantungan pupuk kimia sintetis 
 
 - **Katalog Produk Pembenah Tanah**: [Lihat Produk Saprodi Pertanian](/produk/saprodi-pertanian/)
 - **Artikel Terkait**: [Solusi Tanah Rusak Akibat Kimia Berlebih](/artikel/solusi-rehabilitasi-tanah-rusak-akibat-pupuk-kimia-berlebih/)
-- **Konsultasi WhatsApp**: [Hubungi Tim Agronomi (0857-4188-3391)](https://wa.me/6285741883391?text=Halo%20Agrokomplek%20Cemerlang,%20saya%20ingin%20konsultasi%20aplikasi%20asam%20humat)
+- **Konsultasi WhatsApp**: [Hubungi Tim Agronomi (0851-8300-2070)](https://wa.me/6285183002070?text=Halo%20Agrokomplek%20Cemerlang,%20saya%20ingin%20konsultasi%20aplikasi%20asam%20humat)
 
 ```json
 {

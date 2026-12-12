@@ -86,7 +86,7 @@ Maksimalkan hasil panen kebun dan kolam Anda di wilayah **Kediri & Blitar** bers
 
 - **Katalog Produk Saprodi**: [Lihat Produk Pertanian & Greenhouse](/produk/)
 - **Portofolio Proyek**: [Dokumentasi Proyek Greenhouse & Fertigasi](/proyek/)
-- **Konsultasi WhatsApp**: [Hubungi Tim Agronomis (0857-4188-3391)](https://wa.me/6285741883391?text=Halo%20Agrokomplek%20Cemerlang%2C%20saya%20ingin%20konsultasi%20kebutuhan%20SOP%20Fermentasi%20Pupuk%20Kandang%20(Kohe)%20Menggunakan%20Dekomposer%20Aktif%20Bebas%20Jamur%20untuk%20lokasi%20di%20Kediri%20%26%20Blitar)
+- **Konsultasi WhatsApp**: [Hubungi Tim Agronomis (0851-8300-2070)](https://wa.me/6285183002070?text=Halo%20Agrokomplek%20Cemerlang%2C%20saya%20ingin%20konsultasi%20kebutuhan%20SOP%20Fermentasi%20Pupuk%20Kandang%20(Kohe)%20Menggunakan%20Dekomposer%20Aktif%20Bebas%20Jamur%20untuk%20lokasi%20di%20Kediri%20%26%20Blitar)
 
 ```json
 {

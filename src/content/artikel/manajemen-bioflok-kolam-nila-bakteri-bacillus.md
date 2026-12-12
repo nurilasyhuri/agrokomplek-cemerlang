@@ -74,7 +74,7 @@ Optimalkan FCR kolam nila Anda dan cegah lonjakan amonia bersama paket probiotik
 
 - **Produk Pendukung Peternakan & Perikanan**: [Lihat Suplemen & Probiotik](/produk/saprodi-pertanian/)
 - **Artikel Terkait**: [Manajemen Kualitas Air Tambak Vaname](/artikel/manajemen-kualitas-air-dasar-tambak-udang-vaname-probiotik/)
-- **Konsultasi WhatsApp**: [Hubungi Ahli Budidaya Air (0857-4188-3391)](https://wa.me/6285741883391?text=Halo%20Agrokomplek%20Cemerlang,%20saya%20ingin%20konsultasi%20bioflok%20nila)
+- **Konsultasi WhatsApp**: [Hubungi Ahli Budidaya Air (0851-8300-2070)](https://wa.me/6285183002070?text=Halo%20Agrokomplek%20Cemerlang,%20saya%20ingin%20konsultasi%20bioflok%20nila)
 
 ```json
 {
