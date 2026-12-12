@@ -1,5 +1,5 @@
 ---
-title: 'Sprayer Elektrik Pertanian 16 Liter'
+title: 'Distributor & Supplier Sprayer Elektrik Pertanian 16 Liter'
 description: 'Alat semprot punggung elektrik 16 liter baterai 12V rechargeable. Tekanan semprot kabut konstan untuk aplikasi pupuk daun dan pestisida tanaman.'
 category: 'perlengkapan-pertanian'
 stockStatus: 'ready'

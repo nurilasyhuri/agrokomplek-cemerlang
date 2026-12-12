@@ -1,5 +1,5 @@
 ---
-title: 'Smart Farming IoT dan Otomasi Greenhouse'
+title: 'Jasa Pasang & Supplier Smart Farming IoT Otomasi Greenhouse'
 seoTitle: 'Jual Smart Farming IoT Otomasi Greenhouse'
 description: 'Sistem IoT smart farming untuk kontrol fertigasi presisi, pantau suhu dan kelembapan, serta kendali aktuator greenhouse berbasis smartphone.'
 category: 'perlengkapan-greenhouse'

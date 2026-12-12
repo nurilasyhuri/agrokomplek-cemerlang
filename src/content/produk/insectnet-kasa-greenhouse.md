@@ -1,5 +1,5 @@
 ---
-title: 'Kasa Insect Net 50 Mesh Anti Kutu Kebul'
+title: 'Distributor & Supplier Kasa Insect Net 50 Mesh Anti Kutu Kebul'
 description: 'Kasa insect net 50 mesh micro-barrier untuk ventilasi greenhouse. Menghalau hama kutu kebul, thrips, dan kutu daun dengan sirkulasi udara tetap lancar.'
 category: 'perlengkapan-greenhouse'
 price: 1250000

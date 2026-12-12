@@ -1,5 +1,5 @@
 ---
-title: 'Mulsa Plastik Hitam Perak (MPHP) 120 cm'
+title: 'Supplier & Distributor Mulsa Plastik Hitam Perak (MPHP) 120 cm'
 description: 'Mulsa plastik hitam perak (MPHP) lebar 120 cm tebal 0.35 mm. Menjaga kelembapan tanah, memantulkan sinar UV pengusir hama, dan menekan gulma bedengan.'
 category: 'perlengkapan-pertanian'
 stockStatus: 'ready'

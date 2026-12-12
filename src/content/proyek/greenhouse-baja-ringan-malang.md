@@ -1,5 +1,5 @@
 ---
-title: 'Pembangunan Greenhouse Baja Ringan Presisi 300 m² di Malang'
+title: 'Jasa Pembuatan Greenhouse Baja Ringan Presisi 300 m² di Malang'
 seoTitle: 'Pembangunan Greenhouse Baja Ringan di Malang'
 description: 'Studi kasus pembangunan greenhouse baja ringan 300 m² di Malang. Dokumentasi instalasi rangka galvalume, plastik UV, dan hasil panen kebun.'
 clientType: 'komersial'

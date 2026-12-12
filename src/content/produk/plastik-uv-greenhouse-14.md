@@ -1,5 +1,5 @@
 ---
-title: 'Plastik UV Greenhouse 14% 200 Micron'
+title: 'Distributor & Supplier Plastik UV Greenhouse 14% 200 Micron'
 description: 'Plastik UV ketebalan 200 micron (0,20 mm) dengan 14% UV stabilizer. Atap pelindung greenhouse tanaman hortikultura tahan panas matahari dan hujan tropis.'
 category: 'perlengkapan-greenhouse'
 price: 2300000

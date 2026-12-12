@@ -1,5 +1,5 @@
 ---
-title: 'Pupuk NPK Mutiara 16-16-16'
+title: 'Distributor & Supplier Pupuk NPK Mutiara 16-16-16 Asli'
 description: 'Pupuk NPK 16-16-16 formula seimbang untuk memacu pertumbuhan vegetatif, perakaran, dan pembuahan tanaman hortikultura dan sayuran pangan.'
 category: 'saprodi-pertanian'
 stockStatus: 'ready'

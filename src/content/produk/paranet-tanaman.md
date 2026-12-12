@@ -1,5 +1,5 @@
 ---
-title: 'Paranet Tanaman 65% dan 75% Shading Net'
+title: 'Pabrik & Distributor Paranet Tanaman 65% dan 75% Shading Net'
 seoTitle: 'Jual Paranet Tanaman 65% dan 75% Shading Net'
 description: 'Paranet peneduh tanaman 65% dan 75% bahan HDPE monofilament. Jaring shading net greenhouse dan persemaian bibit tahan panas serta anti-getas.'
 category: 'perlengkapan-greenhouse'

@@ -64,7 +64,7 @@ const productKeywords = [
   'toko pertanian malang',
 ];
 
-const baseTitle = product.data.seoTitle || `Jual ${product.data.title}`;
+const baseTitle = product.data.seoTitle || (/^(Jual|Jasa|Supplier|Distributor|Pabrik)\b/i.test(product.data.title) ? product.data.title : `Distributor & Jual ${product.data.title}`);
 const pageTitle = baseTitle.includes('Agrokomplek') ? baseTitle : `${baseTitle} - Agrokomplek Cemerlang`;
 ---
 

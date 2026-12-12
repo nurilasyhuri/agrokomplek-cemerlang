@@ -1,5 +1,5 @@
 ---
-title: 'Tray Semai 128 Lubang Pembibitan'
+title: 'Supplier & Grosir Tray Semai 128 Lubang Pembibitan'
 description: 'Tray semai plastik elastis 128 lubang untuk persemaian bibit cabai, tomat, melon, dan sayuran. Perakaran rapi, kokoh, dan mudah dipindah tanam.'
 category: 'perlengkapan-pertanian'
 stockStatus: 'ready'
