@@ -1,5 +1,5 @@
 ---
-title: 'Standar Pemasangan Spring Clip & Profil Lock C Galvanis Anti Karat Greenhouse'
+title: 'Jual Material & Jasa Pembuatan Pemasangan Spring Clip & Profil Lock C Galvanis Anti Karat Greenhouse'
 description: 'Panduan teknis memasang profil lock C dan kawat zigzag spring clip. Mengunci plastik UV 200 mikron dan insect net agar kencang, rapi, dan tahan angin badai.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

@@ -1,5 +1,5 @@
 ---
-title: 'Manajemen Bioflok Kolam Terpal Ikan Nila dengan Kultur Bakteri Bacillus'
+title: 'Jual & Paket Pembuatan Manajemen Bioflok Kolam Terpal Ikan Nila dengan Kultur Bakteri Bacillus'
 description: 'SOP pembentukan bioflok kolam terpal bulat ikan nila: rasio C/N, dosis molase sumber karbon, suplai oksigen aerator, dan pengendalian amonia air kolam.'
 publishDate: '01 November 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

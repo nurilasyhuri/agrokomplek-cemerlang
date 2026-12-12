@@ -1,5 +1,5 @@
 ---
-title: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Nganjuk: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Nganjuk: Solusi Teruji Petani Modern'
 seoTitle: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Nganjuk'
 description: 'Panduan praktis trichoderma cegah layu fusarium di wilayah Nganjuk, Jawa Timur. Fokus pengembangan sentra produksi bawang merah utama Jawa Timur dan padi palawija dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '30 November 2026'

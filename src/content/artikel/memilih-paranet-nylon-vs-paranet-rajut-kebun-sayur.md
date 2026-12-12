@@ -1,5 +1,5 @@
 ---
-title: 'Perbandingan Paranet Nylon Monofilamen vs Paranet Rajut Tape untuk Kebun Holtikultura'
+title: 'Jual Material & Jasa Pembuatan Paranet Nylon Monofilamen vs Paranet Rajut Tape untuk Kebun Holtikultura'
 description: 'Ulasan spesifikasi teknis paranet peneduh tanaman 65%, 75%, dan 85%. Perbedaan material nylon monofilamen vs rajut pita tape PE, kekuatan angin, dan umur pakai lapangan.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

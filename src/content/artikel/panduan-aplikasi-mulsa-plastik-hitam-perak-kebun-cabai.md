@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Teknis Pemasangan Mulsa Plastik Hitam Perak (MPHP) Kebun Cabai & Hortikultura'
+title: 'Supplier & Jual Pemasangan Mulsa Plastik Hitam Perak (MPHP) Kebun Cabai & Hortikultura'
 description: 'Cara pasang mulsa plastik hitam perak (MPHP) agar rapi, kencang, dan tahan angin. Mencegah gulma liar, menjaga kelembapan tanah, dan memantulkan sinar hama thrips.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

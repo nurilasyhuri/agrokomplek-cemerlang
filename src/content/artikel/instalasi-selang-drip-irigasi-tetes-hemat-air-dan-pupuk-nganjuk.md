@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Nganjuk: Solusi Teruji Petani Modern'
+title: 'Jual & Jasa Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Nganjuk: Solusi Teruji Petani Modern'
 seoTitle: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Nganjuk'
 description: 'Panduan praktis irigasi tetes selang drip di wilayah Nganjuk, Jawa Timur. Fokus pengembangan sentra produksi bawang merah utama Jawa Timur dan padi palawija dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '2 Desember 2026'

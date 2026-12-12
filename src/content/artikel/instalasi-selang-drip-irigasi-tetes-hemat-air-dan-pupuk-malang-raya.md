@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Malang Raya: Solusi Teruji Petani Modern'
+title: 'Jual & Jasa Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Malang Raya: Solusi Teruji Petani Modern'
 seoTitle: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Malang Raya'
 description: 'Panduan praktis irigasi tetes selang drip di wilayah Malang Raya, Jawa Timur. Fokus pengembangan sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '17 November 2026'

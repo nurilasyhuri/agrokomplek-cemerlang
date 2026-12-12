@@ -1,5 +1,5 @@
 ---
-title: 'Manajemen Pemupukan NPK Seimbang & Formula AB Mix untuk Pertanian Produktif'
+title: 'Supplier & Jual Manajemen Pemupukan NPK Seimbang & Formula AB Mix untuk Pertanian Produktif'
 description: 'Panduan teknis aplikasi pupuk NPK 16-16-16 dan nutrisi hidroponik AB Mix. Menjaga nilai EC air tandon, pH larutan 5.5-6.5, dan mencegah klorosis daun tanaman.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

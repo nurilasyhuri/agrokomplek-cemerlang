@@ -1,5 +1,5 @@
 ---
-title: 'Aplikasi Asam Humat (Humic Acid) Dosis Tepat untuk Menggemburkan Tanah Liat Keras'
+title: 'Supplier & Jual Aplikasi Asam Humat (Humic Acid) Dosis Tepat untuk Menggemburkan Tanah Liat Keras'
 description: 'Panduan teknis aplikasi asam humat kalium humat untuk meremahkan tanah lempung liat keras, meningkatkan KTK tanah, dan melarutkan residu fosfat pupuk kimia.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

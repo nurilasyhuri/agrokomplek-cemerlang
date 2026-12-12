@@ -1,5 +1,5 @@
 ---
-title: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Kediri & Blitar'
 description: 'Panduan praktis trichoderma cegah layu fusarium di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '23 November 2026'

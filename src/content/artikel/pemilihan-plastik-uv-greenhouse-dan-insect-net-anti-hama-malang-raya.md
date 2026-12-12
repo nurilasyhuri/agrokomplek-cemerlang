@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Malang Raya: Solusi Teruji Petani Modern'
+title: 'Jual Material & Jasa Pembuatan: Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Malang Raya: Solusi Teruji Petani Modern'
 seoTitle: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Malang Raya'
 description: 'Panduan praktis plastik uv greenhouse insect net di wilayah Malang Raya, Jawa Timur. Fokus pengembangan sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '18 November 2026'

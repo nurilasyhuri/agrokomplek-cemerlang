@@ -1,5 +1,5 @@
 ---
-title: 'Tips Memilih Tray Semai 128 Lubang untuk Pembibitan Bibit Unggul Bebas Stres Akar'
+title: 'Supplier & Jual Tray Semai 128 Lubang untuk Pembibitan Bibit Unggul Bebas Stres Akar'
 description: 'Panduan teknis memilih tray semai (pot tray) 128 lubang untuk persemaian cabai, tomat, dan sayuran daun. Formulasi media semai dan teknik cabut pindah tanam aman.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'

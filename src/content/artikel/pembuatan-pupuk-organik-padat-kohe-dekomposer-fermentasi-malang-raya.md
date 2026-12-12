@@ -1,5 +1,5 @@
 ---
-title: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Malang Raya: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Malang Raya: Solusi Teruji Petani Modern'
 seoTitle: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Malang Raya'
 description: 'Panduan praktis fermentasi pupuk kandang kohe di wilayah Malang Raya, Jawa Timur. Fokus pengembangan sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '21 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Plastik UV vs Paranet: Perbedaan Fungsi, Kerapatan & Cara Pasang'
+title: 'Jual Material & Jasa Pembuatan Plastik UV vs Paranet: Perbedaan Fungsi, Kerapatan & Cara Pasang'
 seoTitle: 'Perbedaan Plastik UV dan Paranet Tanaman'
 description: 'Pahami perbedaan fungsi plastik UV 14%-20% (200 mikron) dan paranet shading net 65%-75% untuk perlindungan optimal greenhouse hortikultura tropis.'
 publishDate: '1 September 2026'

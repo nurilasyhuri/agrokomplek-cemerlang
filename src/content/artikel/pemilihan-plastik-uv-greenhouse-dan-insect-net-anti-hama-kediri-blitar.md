@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Jual Material & Jasa Pembuatan: Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Kediri & Blitar'
 description: 'Panduan praktis plastik uv greenhouse insect net di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '25 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Banyuwangi: Solusi Teruji Petani Modern'
+title: 'Jual & Jasa Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Banyuwangi: Solusi Teruji Petani Modern'
 seoTitle: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Banyuwangi'
 description: 'Panduan praktis irigasi tetes selang drip di wilayah Banyuwangi, Jawa Timur. Fokus pengembangan buah naga organik, jeruk siam, semangka, dan cabai jamu dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '8 Desember 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Jual & Jasa Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'Instalasi Selang Drip Irigasi Tetes Presisi Hemat Air & Tenaga Kerja di Kediri & Blitar'
 description: 'Panduan praktis irigasi tetes selang drip di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '24 November 2026'

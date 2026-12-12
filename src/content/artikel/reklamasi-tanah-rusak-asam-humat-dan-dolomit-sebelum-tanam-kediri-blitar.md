@@ -1,5 +1,5 @@
 ---
-title: 'SOP Reklamasi pH Tanah Masam & Pemulihan Tanah Rusak Menggunakan Asam Humat di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Reklamasi pH Tanah Masam & Pemulihan Tanah Rusak Menggunakan Asam Humat di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'SOP Reklamasi pH Tanah Masam & Pemulihan Tanah Rusak Menggunakan Asam Humat di Kediri & Blitar'
 description: 'Panduan praktis asam humat dan dolomit tanah masam di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '26 November 2026'

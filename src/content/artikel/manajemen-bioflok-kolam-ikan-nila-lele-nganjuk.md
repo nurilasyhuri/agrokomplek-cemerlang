@@ -1,5 +1,5 @@
 ---
-title: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Nganjuk: Solusi Teruji Petani Modern'
+title: 'Jual & Paket Pembuatan Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Nganjuk: Solusi Teruji Petani Modern'
 seoTitle: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Nganjuk'
 description: 'Panduan praktis bioflok ikan nila dan lele di wilayah Nganjuk, Jawa Timur. Fokus pengembangan sentra produksi bawang merah utama Jawa Timur dan padi palawija dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '29 November 2026'

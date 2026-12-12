@@ -1,5 +1,5 @@
 ---
-title: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Malang Raya: Solusi Teruji Petani Modern'
+title: 'Jual & Paket Pembuatan Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Malang Raya: Solusi Teruji Petani Modern'
 seoTitle: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Malang Raya'
 description: 'Panduan praktis bioflok ikan nila dan lele di wilayah Malang Raya, Jawa Timur. Fokus pengembangan sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '16 November 2026'

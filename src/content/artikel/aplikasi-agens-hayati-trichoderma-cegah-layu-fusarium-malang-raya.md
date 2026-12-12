@@ -1,5 +1,5 @@
 ---
-title: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Malang Raya: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Malang Raya: Solusi Teruji Petani Modern'
 seoTitle: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Malang Raya'
 description: 'Panduan praktis trichoderma cegah layu fusarium di wilayah Malang Raya, Jawa Timur. Fokus pengembangan sayuran dataran tinggi, apel, bunga potong, dan melon hidroponik dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '16 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Banyuwangi: Solusi Teruji Petani Modern'
+title: 'Jual & Paket Pembuatan Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Banyuwangi: Solusi Teruji Petani Modern'
 seoTitle: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Banyuwangi'
 description: 'Panduan praktis bioflok ikan nila dan lele di wilayah Banyuwangi, Jawa Timur. Fokus pengembangan buah naga organik, jeruk siam, semangka, dan cabai jamu dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '6 Desember 2026'

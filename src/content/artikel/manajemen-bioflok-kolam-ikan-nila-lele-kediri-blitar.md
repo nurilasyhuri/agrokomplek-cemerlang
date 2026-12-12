@@ -1,5 +1,5 @@
 ---
-title: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Jual & Paket Pembuatan Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'Penerapan Teknologi Bioflok Kolam Ikan Nila & Lele Efisiensi Pakan FCR Rendah di Kediri & Blitar'
 description: 'Panduan praktis bioflok ikan nila dan lele di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '22 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Nganjuk: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Nganjuk: Solusi Teruji Petani Modern'
 seoTitle: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Nganjuk'
 description: 'Panduan praktis fermentasi pupuk kandang kohe di wilayah Nganjuk, Jawa Timur. Fokus pengembangan sentra produksi bawang merah utama Jawa Timur dan padi palawija dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '5 Desember 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Banyuwangi: Solusi Teruji Petani Modern'
+title: 'Jual Material & Jasa Pembuatan: Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Banyuwangi: Solusi Teruji Petani Modern'
 seoTitle: 'Panduan Memilih Plastik UV Greenhouse & Insect Net Anti Kutu Kebul di Banyuwangi'
 description: 'Panduan praktis plastik uv greenhouse insect net di wilayah Banyuwangi, Jawa Timur. Fokus pengembangan buah naga organik, jeruk siam, semangka, dan cabai jamu dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '9 Desember 2026'

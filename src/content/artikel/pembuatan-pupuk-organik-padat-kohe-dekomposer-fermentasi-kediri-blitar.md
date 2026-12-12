@@ -1,5 +1,5 @@
 ---
-title: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Kediri & Blitar: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Kediri & Blitar: Solusi Teruji Petani Modern'
 seoTitle: 'SOP Fermentasi Pupuk Kandang (Kohe) Menggunakan Dekomposer Aktif Bebas Jamur di Kediri & Blitar'
 description: 'Panduan praktis fermentasi pupuk kandang kohe di wilayah Kediri & Blitar, Jawa Timur. Fokus pengembangan sentra cabai rawit nasional, jagung pipil, dan peternakan ayam petelur dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '28 November 2026'

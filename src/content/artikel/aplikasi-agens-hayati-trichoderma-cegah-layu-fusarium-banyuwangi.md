@@ -1,5 +1,5 @@
 ---
-title: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Banyuwangi: Solusi Teruji Petani Modern'
+title: 'Supplier & Jual Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Banyuwangi: Solusi Teruji Petani Modern'
 seoTitle: 'Aplikasi Agens Hayati Trichoderma & Gliocladium Basmi Layu Fusarium Tanah di Banyuwangi'
 description: 'Panduan praktis trichoderma cegah layu fusarium di wilayah Banyuwangi, Jawa Timur. Fokus pengembangan buah naga organik, jeruk siam, semangka, dan cabai jamu dengan efisiensi saprodi dan hasil panen melimpah.'
 publishDate: '7 Desember 2026'
