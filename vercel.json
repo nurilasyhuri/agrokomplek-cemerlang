@@ -134,6 +134,16 @@
       "source": "/artikel/reklamasi-tanah-rusak-asam-humat-dan-dolomit-sebelum-tanam-nganjuk",
       "destination": "/artikel/aplikasi-asam-humat-perbaiki-tanah-liat-keras/",
       "permanent": true
+    },
+    {
+      "source": "/artikel/manajemen-bioflok-kolam-ikan-nila-lele-magelang-temanggung",
+      "destination": "/artikel/manajemen-bioflok-kolam-nila-bakteri-bacillus/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pembuatan-pupuk-organik-padat-kohe-dekomposer-fermentasi-banyuwangi",
+      "destination": "/artikel/panduan-fermentasi-pupuk-organik-kohe-dekomposer/",
+      "permanent": true
     }
   ]
 }
