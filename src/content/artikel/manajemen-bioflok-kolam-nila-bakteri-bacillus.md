@@ -5,8 +5,12 @@ publishDate: '01 November 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Perikanan'
 tags: ["bioflok nila", "kolam terpal bulat", "probiotik bacillus", "budidaya nila modern", "jual kolam terpal bioflok", "supplier peralatan tambak ikan", "harga terpal hdpe kolam", "jasa pembuatan kolam bioflok"]
-heroImage: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/artikel/irigasi-drip-kebun.webp'
 ---
+
+## Jawaban Singkat
+
+> Kunci sukses **kolam bioflok ikan nila** adalah menjaga rasio **C/N di kisaran 15:1 hingga 20:1** menggunakan **probiotik bakteri *Bacillus sp.***, sumber karbon (molase/tetes tebu), dolomit untuk menjaga pH 7–8, serta aerasi nonstop 24 jam agar amonia beracun langsung diubah menjadi gumpalan flok pakan alami yang menyehatkan ikan.
 
 Budidaya ikan nila (*Oreochromis niloticus*) sistem bioflok di kolam terpal bulat menjadi primadona bisnis perikanan air tawar perkotaan karena mampu menghasilkan padat tebar tinggi (hingga 100–120 ekor per m³) dengan angka konversi pakan (FCR) serendah 1.0–1.1. Prinsip dasar bioflok adalah mengubah limbah metabolisme beracun (amonia dan feses ikan) menjadi gumpalan biomassa mikroba padat protein (*floc*) yang dapat dimakan kembali oleh ikan nila.
 

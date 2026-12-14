@@ -5,8 +5,12 @@ publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agrokomplek Cemerlang'
 category: 'Pertanian'
 tags: ["asam humat", "humic acid", "kesuburan tanah", "tanah liat keras", "ktk tanah", "supplier saprodi pertanian", "jual alat pertanian modern", "distributor mulsa & pupuk", "harga perlengkapan pertanian"]
-heroImage: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/artikel/irigasi-drip-kebun.webp'
 ---
+
+## Jawaban Singkat
+
+> **Asam humat (*humic acid*)** memperbaiki tanah liat yang keras dan asam dengan cara meningkatkan Kapasitas Tukar Kation (KTK), menggemburkan agregat tanah, dan melepaskan unsur hara fosfat/kalium yang terikat. Aplikasi paling efektif adalah saat **olah tanah sebelum tanam** bersama pupuk dasar dan dikocor ulang di fase vegetatif awal agar penyerapan pupuk NPK meningkat signifikan.
 
 Lahan pertanian yang telah dipupuk kimia anorganik sintetis (seperti urea dan ZA) selama bertahun-tahun tanpa asupan bahan organik rutin hampir pasti mengalami fenomena pemadatan tanah (*soil compaction*). Di lapangan, tanah liat lempung menjadi sekeras batu bata saat musim kemarau dan menjadi bubur lengket tanpa aerasi saat musim hujan. Kondisi ini membuat akar tanaman tercekik kekurangan oksigen, air irigasi tertahan di permukaan (*run-off*), dan pupuk NPK mahal yang ditabur terikat kovalen oleh ion aluminium dan besi bebas sehingga tidak dapat diserap tanaman.
 

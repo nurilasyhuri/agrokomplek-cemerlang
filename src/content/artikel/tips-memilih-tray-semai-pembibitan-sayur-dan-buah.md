@@ -9,6 +9,10 @@ heroImage: '/images/products/tray-semai.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Pilih ukuran lubang **tray semai** sesuai jenis komoditas: **tray 128 lubang** paling serbaguna untuk cabai, tomat, dan sayuran daun (selada, pakcoy), sedangkan **tray 50–72 lubang** lebih cocok untuk bibit berakar besar seperti melon, semangka, dan pepaya. Pilih bahan plastik tebal yang tidak getas agar bisa dipakai berulang kali.
+
 Fase pembibitan (*nursery stage*) adalah tahap paling kritis yang menentukan 60% potensi keberhasilan panen di masa depan. Bibit tanaman muda yang mengalami stres perakaran (*root stress*) atau perakaran patah saat dipindah tanam (*transplanting*) ke lahan terbuka akan mengalami pertumbuhan kerdil, rentan terserang layu bakteri, dan berbuah tidak maksimal.
 
 Penggunaan **[Tray Semai 128 Lubang](/produk/tray-semai-128-lubang/)** berbahan plastik polipropilena (PP) lentur telah menggantikan metode persemaian tradisional polybag plastik atau tebar bedengan karena terbukti menghasilkan bola perakaran kompak yang utuh dan seragam.

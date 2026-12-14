@@ -10,6 +10,10 @@ heroImage: '/images/greenhouse/greenhouse-galvanis.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Dari sisi **pengadaan material & saprodi**, porsi biaya terbesar pada pembuatan greenhouse berasal dari pilihan rangka (bambu, baja ringan, atau pipa galvanis) serta paket penutup (**plastik UV 200 mikron 14%**, **insect net 50 mesh**, **spring clip & profil lock**). Di Agrokomplek Cemerlang, petani bisa memesan paket material lengkap maupun konsultasi kebutuhan bahan sesuai ukuran lahan agar belanja lebih terukur.
+
 Salah satu pertanyaan paling mendasar yang sering diajukan oleh pemilik lahan dan calon investor agribisnis adalah: *"Berapa perkiraan biaya pembuatan greenhouse per meter persegi di Indonesia?"*
 
 Sebagai kontraktor aplikator dan penyedia material pertanian yang berbasis di Malang, kami selalu mengedukasi bahwa **biaya pembuatan greenhouse tidak dapat dipukul rata hanya dari luas lantai semata**. Kondisi topografi lahan, arah terpaan angin tropis, jenis komoditas (misal melon premium, sayuran daun, atau pembibitan), serta sistem irigasi yang dipilih sangat memengaruhi Rencana Anggaran Biaya (RAB) akhir.

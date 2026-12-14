@@ -9,6 +9,10 @@ heroImage: '/images/products/mulsa-plastik.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Pemasangan **Mulsa Plastik Hitam Perak (MPHP)** yang benar selalu meletakkan **sisi perak menghadap ke atas** (memantulkan sinar UV untuk mengusir hama thrips/kutu daun dan mempercepat fotosintesis) dan **sisi hitam menghadap ke tanah** (menekan pertumbuhan gulma serta menjaga kelembapan dan suhu akar tetap stabil).
+
 Penggunaan **[Mulsa Plastik Hitam Perak (MPHP)](/produk/mulsa-plastik-hitam-perak/)** merupakan salah satu kunci sukses efisiensi budidaya komoditas hortikultura bernilai tinggi seperti cabai rawit, cabai merah keriting, tomat, terong, hingga semangka. Lapisan perak pada permukaan atas berfungsi memantulkan spektrum sinar matahari guna mengusir hama kutu daun (*aphids*) dan thrips di bawah tajuk daun, sedangkan lapisan hitam pekat di bagian bawah memblokir fotosintesis biji gulma rumput liar sekaligus menjaga kelembapan tanah bedengan.
 
 Namun, di lapangan sering dijumpai pemasangan mulsa yang kendur, robek saat dilubangi, atau terangkat disapu angin kencang. Sebagai penyedia [saprodi pertanian](/produk/saprodi-pertanian/) terlengkap, **Agrokomplek Cemerlang** merangkum panduan teknis pemasangan mulsa MPHP standar mandor profesional.

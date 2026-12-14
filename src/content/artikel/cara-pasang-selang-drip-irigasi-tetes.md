@@ -10,10 +10,22 @@ heroImage: '/images/artikel/irigasi-drip-kebun.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Pemasangan **selang drip irigasi tetes 16mm** yang awet dan anti mampet wajib memasang **filter 120 mesh** setelah pompa, menggelar selang di bawah **mulsa plastik hitam perak (MPHP)**, dan menggunakan offtake valve di setiap bedengan. Cara ini menghemat air hingga 60% dan membuat distribusi pupuk fertigasi larut air seragam ke setiap lubang tanam.
+
 Sistem irigasi tetes (*drip irrigation*) telah menjadi standar utama bagi petani modern di Indonesia yang ingin memaksimalkan efisiensi air dan pupuk. Dibandingkan penyiraman manual konvensional yang menyita waktu dan boros tenaga kerja, irigasi drip mampu mengalirkan air dan nutrisi langsung ke perakaran tanaman dengan debit terukur.
 
 Berikut adalah panduan langkah demi langkah cara memasang [Selang Drip Irigasi 16mm](/produk/selang-drip-irigasi-16mm/) yang benar untuk bedengan lahan terbuka maupun di dalam greenhouse.
 
+
+## Komponen Wajib Paket Selang Drip 16mm
+
+| Komponen | Ukuran / Spesifikasi | Fungsi |
+| --- | --- | --- |
+| Filter Irigasi | Disc / Screen 120 mesh | Mencegah endapan pupuk menyumbat lubang drip |
+| Selang Drip | PE 16mm (jarak lubang 20–30 cm) | Meneteskan air & nutrisi langsung ke akar |
+| Konektor & Penutup | Offtake valve + End-plug 16mm | Mengatur debit per bedengan & mudah dikuras |
 
 ## 1. Keuntungan Menggunakan Sistem Selang Drip
 

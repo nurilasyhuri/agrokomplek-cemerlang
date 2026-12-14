@@ -333,7 +333,9 @@ export function getArticleSchema(article: {
     description: article.description,
     image: imageUrl,
     author: {
-      '@type': 'Person',
+      '@type': /^(tim|team|agrokomplek)/i.test(article.author || 'Tim Ahli Agrokomplek Cemerlang')
+        ? 'Organization'
+        : 'Person',
       name: article.author || 'Tim Ahli Agrokomplek Cemerlang',
       url: `${CANONICAL_BASE}/tentang-kami/`,
     },

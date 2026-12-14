@@ -10,10 +10,22 @@ heroImage: '/images/products/plastik-uv-greenhouse.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Plastik UV 200 mikron** adalah lembaran kedap air hujan untuk atap greenhouse yang menjaga cahaya tetap tinggi (ideal untuk melon, cabai, hidroponik, tunnel garam). **Paranet (*shading net*)** berbentuk jaring berlubang yang tidak menahan hujan, khusus untuk mengurangi panas & intensitas cahaya matahari (ideal untuk anggrek, pembibitan, dan tanaman hias).
+
 Bagi praktisi pertanian hortikultura maupun pehobi tanaman yang baru pertama kali merancang greenhouse, pertanyaan seputar: *"Lebih baik menggunakan plastik UV atau jaring paranet?"* sering kali muncul.
 
 Secara teknis, **Plastik UV dan Paranet bukanlah produk yang saling menggantikan, melainkan memiliki fungsi fisiologis yang saling melengkapi**. Salah memilih material dapat menyebabkan tanaman kekurangan cahaya fotosintesis atau justru terbakar akibat panas ekstrem.
 
+
+## Perbandingan Cepat: Plastik UV vs Paranet
+
+| Kriteria | Plastik UV 200 Mikron | Paranet (*Shading Net* 55%–75%) |
+| --- | --- | --- |
+| Tahan Air Hujan | Ya (kedap air 100%) | Tidak (berpori tembus air) |
+| Fungsi Utama | Atap pelindung hujan & radiasi UV | Peneduh penurun cahaya & suhu |
+| Cocok Untuk | Melon, cabai, hidroponik, tunnel garam | Anggrek, pembibitan, tanaman hias |
 
 ## 1. Fungsi Utama Plastik UV Greenhouse
 

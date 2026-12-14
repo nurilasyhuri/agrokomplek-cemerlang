@@ -10,6 +10,10 @@ heroImage: '/images/greenhouse/greenhouse-baja-ringan.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Dari sudut pandang **belanja material rangka**, **baja ringan kanal C** lebih hemat di awal dan cepat dirakit untuk bentang kecil–menengah (umur 7–10 tahun), sedangkan **pipa galvanis hot-dip** lebih unggul untuk bentang lebar, beban buah gantung berat, serta ketahanan karat jangka panjang (10–15+ tahun). Kedua jenis rangka tetap wajib dipadukan dengan plastik UV 200 mikron dan sistem pengunci spring clip.
+
 Saat merencanakan pembangunan greenhouse pertanian modern, keputusan paling penting yang menentukan ketahanan investasi Anda adalah: **memilih jenis material rangka utama**. Dua material yang paling sering dibandingkan oleh para petani, pengusaha agribisnis, dan pemilik kebun adalah **baja ringan (profil kanal C & reng zincalume)** versus **pipa besi galvanis hot-dip**.
 
 Masing-masing material memiliki karakteristik teknis, tingkat ketahanan beban, dan profil biaya yang berbeda. Memilih material yang keliru bukan hanya membuat anggaran membengkak, namun dapat berisiko fatal jika struktur gagal menahan terpaan angin badai tropis atau beban gantung tanaman.

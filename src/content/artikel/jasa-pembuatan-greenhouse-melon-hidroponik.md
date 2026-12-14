@@ -10,6 +10,10 @@ heroImage: '/images/greenhouse/instalasi-hidroponik.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Keberhasilan budidaya **melon hidroponik** di dalam greenhouse sangat ditopang oleh paket **saprodi dan material yang tepat**: plastik UV 200 mikron 14% untuk cahaya optimal, insect net 50 mesh penangkal kutu kebul, sistem irigasi tetes (*dripper*), serta **nutrisi AB Mix khusus buah** dengan kontrol EC/pH terukur agar kadar kemanisan (Brix) stabil.
+
 Budidaya melon hidroponik premium seperti varietas **Inthanon, Golden Aroma, Fujisawa, hingga New Kinanti** kini menjadi primadona agribisnis bernilai ekonomi tinggi di Indonesia. Namun, keberhasilan panen buah melon berkualitas ekspor dengan jaring (*net*) sempurna dan kadar kemanisan (*Brix*) di atas 13° sangat bergantung pada satu faktor fundamental: **kualitas konstruksi greenhouse yang menaunginya**.
 
 Melon adalah komoditas dengan nilai investasi tinggi yang sangat sensitif terhadap kelembapan berlebih, serangan hama mikro seperti kutu kebul (*Bemisia tabaci*) pembawa virus Gemini, serta terpaan hawa panas di siang hari.

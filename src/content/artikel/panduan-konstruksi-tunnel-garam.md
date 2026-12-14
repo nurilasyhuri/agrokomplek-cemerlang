@@ -10,10 +10,22 @@ heroImage: '/images/greenhouse/tunnel-garam-greenhouse.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Kunci efisiensi **tunnel garam (prisma garam)** ada pada pemilihan dua material utamanya: **plastik UV 200 mikron** di bagian atap untuk menahan air hujan sekaligus menaikkan suhu penguapan, dan **geomembrane HDPE** di dasar tambak agar kristal garam tetap putih bersih bebas lumpur.
+
 Petani garam konvensional di pesisir Indonesia kerap menghadapi kendala musim kemarau basah atau hujan mendadak yang merusak kristalisasi air tua (*brine*) di meja tambak terbuka. 
 
 Inovasi **Tunnel Garam (Prisma Garam)** berbasis teknologi konstruksi greenhouse menghadirkan terobosan besar bagi sentra garam di Madura, Pantura Jawa, Nusa Tenggara, dan Sulawesi.
 
+
+## Material Inti Tunnel Garam Prisma
+
+| Material | Spesifikasi | Peran dalam Produksi Garam |
+| --- | --- | --- |
+| Atap Plastik UV | 200 mikron 14% / 20% | Melindungi dari hujan & mempercepat penguapan |
+| Alas Meja Kristalisasi | Geomembrane HDPE | Menjaga garam putih bersih bebas tanah |
+| Rangka | PVC heavy-duty / Pipa galvanis | Menopang bentang tunnel tahan korosi pesisir |
 
 ## 1. Keunggulan Teknologi Tunnel Garam
 
